@@ -16,7 +16,7 @@ Now all you have to do is add those 5 files to this folder:
 
 ![files_installed](https://user-images.githubusercontent.com/37239092/156900200-ef216867-986f-4fec-ba2c-1e26e19f28ca.png)
 
-The files are no installed. Now you have to configure livesplit to actually use them. Go to your layout and click the plus button. You should see "SoulSplitter" under controls:
+The files are now installed. Now you have to configure livesplit to actually use them. Go to your layout and click the plus button. You should see "SoulSplitter" under controls:
 
 ![add_to_layout](https://user-images.githubusercontent.com/37239092/156900225-99d08d96-7a41-45cf-bc7a-18629425563f.png)
 
