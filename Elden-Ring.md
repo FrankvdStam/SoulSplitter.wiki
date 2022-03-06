@@ -2,7 +2,7 @@
 
 Currently Elden Ring is only supported with Easy Anti-Cheat disabled. I don't test if any of this works with it enabled, but people have told me that it doesn't work, so just assume that it has to be disabled. 
 
-To disable Easy Anti-Cheat, go to Steam\steamapps\common\ELDEN RING\Game and create a new text file called "steam_appid.txt" without quotes, and set it's contents to "1245620" quotes. Launching the game from Steam\steamapps\common\ELDEN RING\Game\eldenring.exe will run elden ring without EAC, launching the game from steam will have EAC enabled. Disabling EAC will also disable online play.
+To disable Easy Anti-Cheat, navigate to "Steam\steamapps\common\ELDEN RING\Game" and create a new text file called "steam_appid.txt" without quotes, and set it's contents to "1245620" without quotes. Launching the game from "Steam\steamapps\common\ELDEN RING\Game\eldenring.exe" will run elden ring without EAC, launching the game from steam will have EAC enabled. Disabling EAC will also disable online play.
 
 There are 2 timing methods available for Elden Ring. There is in game time and real time attack with load removal. Both have support for auto-start. There is no official timing method for speedruns yet, these two methods are provided for testing, until the community decides upon a method. 
 
