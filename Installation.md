@@ -1,4 +1,9 @@
 # Installation
+SoulSplitter is now part of livesplit's autosplitters.xml. All you have to do is click activate after selecting Elden Ring as game:
+
+![image](https://user-images.githubusercontent.com/37239092/159161213-9f35653d-8aef-4914-bd1f-104c478216ed.png)
+
+Outdated:
 
 You can follow [this link](https://github.com/FrankvdStam/SoulSplitter/releases) to find the latest release. You will find a zip of the the specific version, and a zip/tar.gz of the source code. Click on the version zip to download that specific release of the plugin. This is what it should look like:
 
