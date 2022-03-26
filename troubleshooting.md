@@ -8,7 +8,7 @@ And look for red text next to the version:
 
 ![image](https://user-images.githubusercontent.com/37239092/160215687-8fce8ae8-c194-490f-b26b-164552121147.png)
 
-In this case, Soulsplitter is asking if easy anti cheat was actually properly disabled, because it is not getting access to game. Disabling easy anti cheat or running livesplit as administrator could solve this problem.
+In this case, Soulsplitter is asking if easy anti cheat was actually properly disabled, because it is not getting access to the game. Disabling easy anti cheat or running livesplit as administrator could solve this problem.
 
 
 No errors? Make sure livesplit is configured to use game time. Open the layout settings:
