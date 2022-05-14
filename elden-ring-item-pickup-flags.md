@@ -652,7 +652,6 @@ Row ID;Row Name;Item Acquisition Flag
 103900;[Ranni the Witch] Spirit Calling Bell;60110  
 103901;[Ranni the Witch] Lone Wolf Ashes;400390  
 103910;[Ranni the Witch] Carian Inverted Statue;400391  
-103920;[Ranni the Witch] Cursemark of Death;400392  
 103930;[Ranni the Witch] Dark Moon Greatsword;400393  
 103940;[Ranni the Witch] Miniature Ranni;400394  
 103950;[Ranni the Witch] Fingerslayer Blade;400395  
