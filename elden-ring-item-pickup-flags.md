@@ -1982,7 +1982,6 @@ Row ID;Row Name;Item Acquisition Flag
 14000900;[LD - Academy of Raya Lucaria] Ritual Pot;66410  
 14000910;[LD - Academy of Raya Lucaria] Glintstone Scarab;14007910  
 14000920;[LD - Academy of Raya Lucaria] Terra Magicus;14007920  
-14000930;[LD - Academy of Raya Lucaria] Academy Glintstone Key;14007930  
 14000940;[LD - Academy of Raya Lucaria] Radagon Icon;14007940  
 14000950;[LD - Academy of Raya Lucaria] Glintstone Craftsman's Cookbook [5];67420  
 14000960;[LD - Academy of Raya Lucaria] Dark Moon Ring;114  
