@@ -1,3 +1,8 @@
+****These are the item pickup flags, as extracted via [Yapped](https://github.com/vawser/Yapped-Rune-Bear). The number in the right-most column is the event flag.
+  
+Event flags for items that appear only once in the game can still occur twice in this list. There might be any number of flags associated with the item you want to split on. You will have to just try them all. You can also contact me and tell me which item pickup is giving you trouble, and I will find the right flag for you.
+
+
 0;DEBUG;-1  
 1;DEBUG;-1  
 2;DEBUG;-1  
