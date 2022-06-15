@@ -1,5 +1,4 @@
-
-
+These are the item pickup flags, as extracted via [Yapped](https://github.com/vawser/Yapped-Rune-Bear). The number in the right-most column is the event flag.
 
 RowID;name;eventflag
 
