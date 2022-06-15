@@ -2,10 +2,6 @@ These are the item pickup flags, as extracted via [Yapped](https://github.com/va
 
 RowID;name;eventflag
 
-0;test_param0 -- test_param0;-1  
-1;Knight Test_Recovery Medicine x 1 [Confirmed] Weapon Material -- 騎士テスト_回復薬×1【確定】武器素材;-1  
-2;Simulator test -- シミュレータテスト;-1  
-10;100% appearance test item -- 100％出現テストアイテム;-1  
 1000;1st_ parachute -- 1st_落下傘;50001000  
 1010;1st_ Japamala Fragment -- 1st_数珠の欠片;50001010  
 1020;1st_ Japamala Fragment -- 1st_数珠の欠片;50001020  
@@ -21,8 +17,6 @@ RowID;name;eventflag
 1530;1st_Recovery slot expansion material -- 1st_回復スロット拡素材;50001530  
 1550;1st_firecracker -- 1st_爆竹;50001550  
 1560;1st_ Japamala Fragment -- 1st_数珠の欠片;50001560  
-1980;Item acquisition &amp; acquisition rate UP test (death) -- アイテム入手 & 入手率UPテスト（死亡）;-1  
-1990;Item acquisition &amp; acquisition rate UP test (enemy turning) -- アイテム入手 & 入手率UPテスト（敵回し）;-1  
 2000;Castle cavalry warrior drop -- 城下　騎馬武者ドロップ;6740  
 2001;Castle cavalry warrior drop -- 城下　騎馬武者ドロップ;50002001  
 2002;Castle cavalry warrior drop -- 城下　騎馬武者ドロップ;50002002  
@@ -68,15 +62,10 @@ RowID;name;eventflag
 2131;Hidden Prison Defeat the Revived Sword Holy -- 隠し牢　甦った剣聖　撃破;50002131  
 2132;Hidden Prison Defeat the Revived Sword Holy -- 隠し牢　甦った剣聖　撃破;50002132  
 2200;Lower layer of the valley Yasha Ape Neckless Kaishakunin (Immortal Slasher Todome) -- 渓谷下層　夜叉猿首なし介錯（不死斬りトドメ）;6747  
-2499;Resurrection right complete recovery -- 復活権全快;-1  
-3000;sword -- 刀;-1  
-3001;Sword_key item -- 刀_キーアイテム;-1  
 3010;α (end of 11) _ Resurrection technique -- α（11末）_復活の術;50003010  
 3011;α (end of 11) _temporary revival right -- α（11末）_テンポラリ復活権;50003011  
 3015;α (end of 11) _ Shuriken -- α（11末）_手裏剣;50003015  
-3020;α (end of 11) _ Immortal sword -- α（11末）_不死切りの刀;-1  
 3030;α (end of 11) _ pill prescription -- α（11末）_丸薬の処方箋;50003030  
-3040;α (end of 11) _ night eyes -- α（11末）_夜目;-1  
 3050;VP version_pills (regeneration) -- VP版_丸薬（リジェネ）;50003050  
 3060;VP version_Left hand prosthesis_Valuables -- VP版_左手義手_貴重品;50003060  
 3070;Left hand prosthesis_armor -- 左手義手_防具;50003070  
@@ -87,54 +76,7 @@ RowID;name;eventflag
 3210;Finger whistle strengthening tips -- 指笛強化ヒント;50003210  
 3220;Transformation tips -- 変わり身ヒント;50003220  
 3300;Hard mode amulet -- ハードモード解禁お守り;50003300  
-3400;Bell demon _ noon -- 鐘鬼_昼;-1  
-3410;Bell demon _ evening -- 鐘鬼_夕;-1  
-3420;Bell demon _ night -- 鐘鬼_夜;-1  
-3430;Bell Demon_Bell Evening -- 鐘鬼_鐘宵;-1  
-3500;Dragon Cough Curse_Busshi -- 竜咳の呪い_仏師;-1  
-3510;Dragon Cough Curse_Seller Bandit -- 竜咳の呪い_物売り野盗;-1  
-3520;Dragon Cough Curse_White Rappa -- 竜咳の呪い_白らっぱ;-1  
-3530;Dragon cough curse _ kidnapped younger man -- 竜咳の呪い_さらわれた下男;-1  
-3540;Dragon Cough Curse _ Fascinated Samurai -- 竜咳の呪い_魅了された侍;-1  
-3550;Dragon Cough Curse_Immortal Experiment Doctor -- 竜咳の呪い_不死実験の医僧;-1  
-3600;Dragon Cough Curse_Suzu Auntie&#39;s Son -- 竜咳の呪い_鈴婆の息子;-1  
-3610;Dragon Cough Curse_Decent Villager -- 竜咳の呪い_まともな村人;-1  
-3650;Dragon Cough Curse_Suzu -- 竜咳の呪い_鈴婆;-1  
-3660;Dragon Cough Curse_Yao Hioka -- 竜咳の呪い_八尾比丘尼;-1  
-3700;Dragon Cough Curse_Crow&#39;s Bed Tomb Fishing -- 竜咳の呪い_鴉の寝床の墓漁り;-1  
-3710;Dragon Cough Curse_ Grave Fishing Near the Battlefield -- 竜咳の呪い_戦場近くの墓漁り;-1  
-3720;Dragon Cough Curse _ Grave fishing in front of abandoned prison -- 竜咳の呪い_捨て牢前の墓漁り;-1  
-3730;Dragon Cough Curse_Snake Burrow Grave Fishing -- 竜咳の呪い_蛇の巣穴の墓漁り;-1  
-3740;Dragon Cough Curse_ Shugendo Tomb Fishing -- 竜咳の呪い_修験道の墓漁り;-1  
-3750;Dragon Cough Curse _ Cliff Road Grave Fishing -- 竜咳の呪い_崖道の墓漁り;-1  
-3760;Dragon Cough Curse_Araji Shop Clerk -- 竜咳の呪い_荒れ寺ショップ店員;-1  
 3800;Mask_finished product -- お面_完成品;6022  
-5000;Bandit Reward -- 盗賊団の報酬;-1  
-5010;Tomb King&#39;s Eyes -- 墓王の瞳;-1  
-5020;Pledge Berserker Reward -- 誓約バーサーカー報酬;-1  
-5030;Proof of friendship of the sun -- 太陽の友情の証;-1  
-5040;Dragon scales -- 竜のうろこ;-1  
-5200;Human nature 2pt 100% -- 人間性 2pt 100％;-1  
-5210;Human nature 3pt 100% -- 人間性 3pt 100％;-1  
-5220;Human nature 6pt 100% -- 人間性 6pt 100％;-1  
-5230;Human nature 10pt 100% -- 人間性 10pt 100％;-1  
-5240;Human nature 20pt 100% -- 人間性 20pt 100％;-1  
-5250;Human nature 30pt 100% -- 人間性 30pt 100％;-1  
-5260;Human nature 40pt 100% -- 人間性 40pt 100％;-1  
-5270;Human nature 50pt 100% -- 人間性 50pt 100％;-1  
-5280;Human nature 100pt 100% -- 人間性 100pt 100％;-1  
-5500;Dark spirit defeat reward -- 闇霊撃破報酬;-1  
-5510;White Spirit Multi Success Reward -- 白霊　マルチ成功時報酬;-1  
-5520;Reward for defeating a ghost / red sign spirit -- 乱入霊・赤サイン霊　ホスト撃破時報酬;-1  
-5530;Dark Spirit / Rosalia Red Spirit Reward for defeating the host -- 闇霊・ロザリア赤霊　ホスト撃破時報酬;-1  
-5540;Dark Spirit / Rosalia Red Spirit Red Scare Spirit Defeat Reward -- 闇霊・ロザリア赤霊　赤狩り霊撃破時報酬;-1  
-5550;Red Scare Spirit (1;0  
-5560;Red Berserker (Intrusion) Self-Killing Reward -- 赤バーサーカー（乱入）の自力殺害報酬;-1  
-5570;Special reward for Red Scare Spirit (1) -- 赤狩り霊（１）用特殊報酬;-1  
-5580;Map Guardian Spirit (Forest) Reward for defeating the host -- マップ守護霊（森）　ホスト撃破時報酬;-1  
-5590;Map Guardian Spirit (Forest) Defeat Reward -- マップ守護霊（森）撃破報酬;-1  
-5600;Map Guardian Spirit (Anor) Reward for defeating the host -- マップ守護霊（アノール）　ホスト撃破時報酬;-1  
-5610;Map Guardian Spirit (Anor) Defeat Reward -- マップ守護霊（アノール）撃破報酬;-1  
 5700;Protagonist _head_shura -- 主人公_頭_修羅;50003400  
 5701;Protagonist _ torso _ shura _ immortal slash -- 主人公_胴_修羅_不死斬りあり;50003401  
 5702;Protagonist _ torso _ shura _ no immortal slash -- 主人公_胴_修羅_不死斬りなし;50003402  
@@ -168,150 +110,22 @@ RowID;name;eventflag
 5840;Rematch Mode_Reward Check_EX Genichiro -- 再戦モード_報酬チェック_EX弦一郎;50003474  
 5850;Rematch Mode_Reward Check_EX Father-in-law -- 再戦モード_報酬チェック_EX義父;50003475  
 5860;Rematch Mode_Reward Check_EX One Heart -- 再戦モード_報酬チェック_EX一心;50003476  
-9000;Human nature -- 人間性;-1  
-9010;Human nature x4 -- 人間性x4;-1  
-9020;Human nature twins -- 人間性の双子;-1  
-9030;Return bone fragment -- 帰還の骨片;-1  
-10000;Level Up Reward_Default -- レベルアップ報酬_デフォルト;-1  
-10100;Level-up reward_Lv010 -- レベルアップ報酬_Lv010;-1  
-20000;Remaining machine 00_Miscellaneous fish A -- 残機00_雑魚A;-1  
-20010;Remaining machine 01_Miscellaneous fish A -- 残機01_雑魚A;-1  
-20020;Remaining machine 02_Miscellaneous fish A -- 残機02_雑魚A;-1  
-20030;Remaining machine 03_Miscellaneous fish A -- 残機03_雑魚A;-1  
-20040;Remaining machine 04_Miscellaneous fish A -- 残機04_雑魚A;-1  
-20050;Remaining machine 05_Miscellaneous fish A -- 残機05_雑魚A;-1  
-21000;Remaining machine 00_ strong enemy A -- 残機00_強敵A;-1  
-21010;Remaining machine 01_ strong enemy A -- 残機01_強敵A;-1  
-21020;Remaining machine 02_strong enemy A -- 残機02_強敵A;-1  
-21030;Remaining machine 03_ strong enemy A -- 残機03_強敵A;-1  
-51000;Buddhist priest -- 仏師;-1  
-51100;Prince -- 皇子;-1  
-51200;Ninja Army Chief -- 忍軍の長;-1  
 51300;Combat tutorial NPC -- 戦闘チュートリアルNPC;50006130  
-51400;White Rappa_Honjo -- 白らっぱ_本城;-1  
-51410;White Rappa_Kite Flying Ground -- 白らっぱ_凧揚げ場;-1  
-51420;White Rappa_ Training Ground -- 白らっぱ_修行場;-1  
 51430;White Rappa_When the event is completed -- 白らっぱ_イベント完遂時;50006140  
-51500;Female player -- 女奏者;-1  
 51600;Suzubaa_Modern -- 鈴ばばあ_現代;50006160  
-51610;Suzubaa_Samurai Residence -- 鈴ばばあ_武家屋敷;-1  
 51700;Selling bandits -- 物売り野盗;50006170  
 51710;Selling bandits _ Survival after the Tokugawa invasion -- 物売り野盗_徳川襲来後生存;50006170  
-51800;Suzuba&#39;s son -- 鈴ばばあの息子;-1  
-51810;Suzuba&#39;s son _ After clearing the samurai residence -- 鈴ばばあの息子_武家屋敷クリア後;-1  
-51820;Suzuba&#39;s son_Samurai residence -- 鈴ばばあの息子_武家屋敷;-1  
-52000;Woman in the lookout turret -- 見張り櫓の女;-1  
-52100;Swordsman -- 剣客;-1  
-52200;Chigo -- 稚児;-1  
-52300;Medical Holy Daughter -- 医聖の娘;-1  
-52400;Kensei -- 剣聖;-1  
 52500;Giants Innsmouth -- 巨人インスマウス;50006250  
 52501;Giants Innsmouth -- 巨人インスマウス;50006251  
-52600;The kidnapped younger man -- さらわれ下男;-1  
-52610;The kidnapped young man_infinite corridor -- さらわれ下男_無限回廊;-1  
-52620;With the kidnapped young man _ Anayama -- さらわれ下男_穴山と一緒;-1  
-52630;The kidnapped young man _ Tokugawa invades and dies -- さらわれ下男_徳川襲来死亡;-1  
-52640;The kidnapped young man _ immortal experiment crucifixion -- さらわれ下男_不死実験磔;-1  
 52650;The kidnapped young man _ immortality experiment completed -- さらわれ下男_不死実験完成;50006260  
-52700;A decent villager -- まともな村人;-1  
-52710;A decent villager_zombie -- まともな村人_ゾンビ化;-1  
-52800;Sick village priest -- 病み村神主;-1  
 52810;Sick Village Kannushi_Innsmouth Defeat Reward -- 病み村神主_インスマウス化撃破報酬;50006281  
-52900;Yaohioka Nun -- 八百比丘尼;-1  
-53000;Fascinated Samurai_Abandoned Prison -- 魅了された侍_捨て牢;-1  
-53010;Fascinated Samurai_Dungeon -- 魅了された侍_地下牢;-1  
-53020;Fascinated Samurai_Sick Village Entrance -- 魅了された侍_病み村入り口;-1  
-53030;Fascinated Samurai_In front of the Sick Village Square -- 魅了された侍_病み村広場前;-1  
-53040;Fascinated Samurai_Immortal Experiment Crucifixion -- 魅了された侍_不死実験磔;-1  
 53050;Enchanted Samurai_Immortality Experiment Completed -- 魅了された侍_不死実験完成;50006301  
-53100;Immortal Experiment Doctor -- 不死実験の医僧;-1  
 53110;Immortal Experiment Doctor_Final Stage -- 不死実験の医僧_最終段階;50006319  
-53120;Immortal Experiment Doctor_Prison -- 不死実験の医僧_牢屋内;-1  
-53200;Sokushinbutsu -- 即身仏;-1  
-53300;rival -- ライバル;-1  
-53400;Butterflies -- お蝶;-1  
-53500;Horse-riding warrior -- 騎馬武者;-1  
-53600;Scale shop_Samurai residence_Vase -- 鱗ショップ_武家屋敷_壺;-1  
-53610;Scale shop_Samurai residence_Carp -- 鱗ショップ_武家屋敷_鯉;-1  
-53650;Scale shop_submerged city_pot -- 鱗ショップ_水没都_壺;-1  
-53660;Scale shop_submerged city_carp -- 鱗ショップ_水没都_鯉;-1  
-54100;Crow bed grave fishing -- 鴉の寝床の墓漁り;-1  
-54200;Tomb fishing near the battlefield -- 戦場近くの墓漁り;-1  
-54300;Tomb fishing in front of abandoned prison -- 捨て牢前の墓漁り;-1  
-54400;Snake burrow grave fishing -- 蛇の巣穴の墓漁り;-1  
-54500;Shugendo grave fishing -- 修験道の墓漁り;-1  
-54600;Cliff road grave fishing -- 崖道の墓漁り;-1  
 54700;Araji Shop Clerk_Honjo -- 荒れ寺ショップ店員_本城;50006470  
 54710;Araji Shop Clerk_Castle -- 荒れ寺ショップ店員_城下;50006470  
-54800;Captive temple miscellaneous fish -- 囚われの寺雑魚;-1  
-55000;Nanban armor -- 南蛮甲冑;-1  
-60000;Demon Buddha_Purchase Remaining Machine -- 鬼仏_残機購入;-1  
-60100;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60110;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60120;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60130;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60140;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60150;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60160;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60170;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60180;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60190;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60200;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60210;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60211;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60220;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60221;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60230;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60231;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60240;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60241;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60250;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60251;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60260;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60261;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60270;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60271;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60280;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60281;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60290;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60291;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60300;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60301;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60310;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60311;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60320;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60321;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60330;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60331;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60340;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60341;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60350;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60351;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60360;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60361;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60370;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60371;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60510;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60520;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60530;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60540;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60550;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60560;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60570;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60580;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60590;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60600;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60610;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60620;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60630;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60640;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60650;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60660;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
-60670;After selecting Demon Buddha_PU Enhancement -- 鬼仏_PU強化を選択後;-1  
 61000;Buddhist _ Ninja style -- 仏師_忍び流奥義条件満たした;6705  
 61004;Buddhist _ Ninja style -- 仏師_忍び流奥義条件満たした;6706  
 61006;Buddhist _ Hard mode OFF _ Amulet -- 仏師_ハードモードOFF時_お守り;50006106  
-61007;Busshi_When hard mode is OFF -- 仏師_ハードモードOFF時;-1  
 61100;Prince_Tsukimi turret -- 皇子_月見櫓;6720  
 61102;Prince_Meditation Room_Censer Look up and get a conversation -- 皇子_瞑想部屋_香炉調べろ会話でもらえる;50006112  
 61104;Prince_Meditation Room_Ohagi -- 皇子_瞑想部屋_おはぎ;50006114  
@@ -329,12 +143,8 @@ RowID;name;eventflag
 61800;Suzuba&#39;s son _ past -- 鈴ばばあの息子_過去;50006180  
 62000;Woman in the lookout turret -- 見張り櫓の女;50006200  
 62200;Chigo_First Conversation -- 稚児_初回会話;50006224  
-62202;Chigo_First Conversation -- 稚児_初回会話;-1  
-62204;Chigo_First Conversation -- 稚児_初回会話;-1  
-62208;Chigo_Chigo rice -- 稚児_稚児米;-1  
 62210;Chigo_Chigo Rice_For children -- 稚児_稚児米_御子用;50006226  
 62212;Chigo_Ice tears -- 稚児_氷涙;50006228  
-62214;Chigo_Sasameyuki -- 稚児_細雪;-1  
 62302;Isei no Musume_Items you can get if you ask questions -- 医聖の娘_問い詰めたらもらえるアイテム;50006232  
 62304;Daughter of Isei_Items that can be obtained from the message of one&#39;s heart -- 医聖の娘_一心の言伝でもらえるアイテム;50006246  
 62306;Daughter of Isei_Items you can get while taking care of Kensei -- 医聖の娘_剣聖を看取っているときにもらえるアイテム;50006236  
@@ -368,12 +178,7 @@ RowID;name;eventflag
 63610;Scale shop_Samurai residence -- 鱗ショップ_武家屋敷;50006361  
 63650;Scale shop_submerged city -- 鱗ショップ_水没都;50006365  
 63660;Scale shop_submerged city -- 鱗ショップ_水没都;50006366  
-64100;Crow bed grave fishing -- 鴉の寝床の墓漁り;-1  
-64200;Tomb fishing near the battlefield -- 戦場近くの墓漁り;-1  
-64300;Tomb fishing in front of abandoned prison -- 捨て牢前の墓漁り;-1  
-64400;Snake burrow grave fishing -- 蛇の巣穴の墓漁り;-1  
 64500;Shugendo grave fishing _ met a child -- 修験道の墓漁り_稚児と会った;50006450  
-64600;Cliff road grave fishing -- 崖道の墓漁り;-1  
 64700;Thank you for rescuing the Araji shop clerk -- 荒れ寺ショップ店員救出のお礼;50006470  
 64710;Araji shop clerk Thank you for treating dragon cough -- 荒れ寺ショップ店員竜咳治療のお礼;50006471  
 67000;[End of 2] Voice of the end _ Nightjars -- 【2末】末期の声_夜鷹衆;50007000  
@@ -993,102 +798,7 @@ RowID;name;eventflag
 9990040;Test_004 -- テスト_004;59900040  
 9990050;Test_005 -- テスト_005;59900050  
 9990060;Test_006 -- テスト_006;59900060  
-10100000;Castle Ochimusha One-handed consumption 1 Default -- 城下　落武者　片手 消費1 デフォルト;-1  
-10100001;Castle Ochimusha One-handed Material 1 Morning -- 城下　落武者　片手 素材1 朝;-1  
-10100011;Castle Ochimusha One-handed Material 1 Noon -- 城下　落武者　片手 素材1 昼;-1  
-10100021;Castle Ochimusha One-handed Material 1 Evening -- 城下　落武者　片手 素材1 夕;-1  
-10100031;Castle Ochimusha One-handed Material 1 Night -- 城下　落武者　片手 素材1 夜;-1  
-10100041;Castle Ochimusha One-handed Material 1 Bell Evening -- 城下　落武者　片手 素材1 鐘宵;-1  
-10100100;Castle Ochimusha Eight Phases Weak Consumption 1 Default -- 城下　落武者　八相弱 消費1 デフォルト;-1  
-10100101;Castle Ochimusha Eight Phases Weak Material 1 Morning -- 城下　落武者　八相弱 素材1 朝;-1  
-10100111;Castle Ochimusha Eight Phases Weak Material 1 Noon -- 城下　落武者　八相弱 素材1 昼;-1  
-10100121;Castle Ochimusha Eight Phases Weak Material 1 Evening -- 城下　落武者　八相弱 素材1 夕;-1  
-10100131;Castle Ochimusha Eight Phases Weak Material 1 Night -- 城下　落武者　八相弱 素材1 夜;-1  
-10100141;Castle Ochimusha Eight Phases Weak Material 1 Bell Evening -- 城下　落武者　八相弱 素材1 鐘宵;-1  
-10100200;Castle Ochimusha Spear Consumption 1 Default -- 城下　落武者　槍 消費1 デフォルト;-1  
-10100201;Castle Ochimusha Spear Material 1 Morning -- 城下　落武者　槍 素材1 朝;-1  
-10100211;Castle Ochimusha Spear Material 1 Noon -- 城下　落武者　槍 素材1 昼;-1  
-10100221;Castle Ochimusha Spear Material 1 Evening -- 城下　落武者　槍 素材1 夕;-1  
-10100231;Castle Ochimusha Spear Material 1 Night -- 城下　落武者　槍 素材1 夜;-1  
-10100241;Castle Ochimusha Spear Material 1 Bell Evening -- 城下　落武者　槍 素材1 鐘宵;-1  
-10100300;Castle Ochimusha Matchlock Consumption 1 Default -- 城下　落武者　火縄銃 消費1 デフォルト;-1  
-10100301;Castle Ochimusha Matchlock Material 1 Morning -- 城下　落武者　火縄銃 素材1 朝;-1  
-10100311;Castle Ochimusha Matchlock Material 1 Noon -- 城下　落武者　火縄銃 素材1 昼;-1  
-10100321;Castle Ochimusha Matchlock Material 1 Evening -- 城下　落武者　火縄銃 素材1 夕;-1  
-10100331;Castle Ochimusha Matchlock Material 1 Night -- 城下　落武者　火縄銃 素材1 夜;-1  
-10100341;Castle Ochimusha Matchlock Material 1 Bell Evening -- 城下　落武者　火縄銃 素材1 鐘宵;-1  
-10100400;Castle Ochimusha Consume 1 Default Mandatory Drop -- 城下　落武者 消費1 デフォルト 必須ドロップ;-1  
-10100500;Castle Ochimusha Eight Phases Consumption 1 Default -- 城下　落武者　八相強 消費1 デフォルト;-1  
-10100501;Castle Ochimusha Hachiso Strong Material 1 Morning -- 城下　落武者　八相強 素材1 朝;-1  
-10100511;Castle Ochimusha Hachiso Strong Material 1 Noon -- 城下　落武者　八相強 素材1 昼;-1  
-10100521;Castle Ochimusha Hachiso Strong Material 1 Evening -- 城下　落武者　八相強 素材1 夕;-1  
-10100531;Castle Ochimusha Hachiso Strong Material 1 Night -- 城下　落武者　八相強 素材1 夜;-1  
-10100541;Castle Ochimusha Hachiso Strong Material 1 Bell Evening -- 城下　落武者　八相強 素材1 鐘宵;-1  
-10101000;Honjo Ochimusha One-handed consumption 1 Default -- 本城 　落武者　片手 消費1 デフォルト;-1  
-10101001;Honjo Ochimusha One-handed Material 1 Morning -- 本城 　落武者　片手 素材1 朝;-1  
-10101011;Honjo Ochimusha One-handed Material 1 Noon -- 本城 　落武者　片手 素材1 昼;-1  
-10101021;Honjo Ochimusha One-handed Material 1 Evening -- 本城 　落武者　片手 素材1 夕;-1  
-10101031;Honjo Ochimusha One-handed Material 1 Night -- 本城 　落武者　片手 素材1 夜;-1  
-10101041;Honjo Ochimusha One-handed Material 1 Kaneyoi -- 本城 　落武者　片手 素材1 鐘宵;-1  
-10101100;Honjo Ochimusha Eight Phases Weak Consumption 1 Default -- 本城 　落武者　八相弱 消費1 デフォルト;-1  
-10101101;Honjo Ochimusha Eight Phases Weak Material 1 Morning -- 本城 　落武者　八相弱 素材1 朝;-1  
-10101111;Honjo Ochimusha Eight Phases Weak Material 1 Noon -- 本城 　落武者　八相弱 素材1 昼;-1  
-10101121;Honjo Ochimusha Eight Phases Weak Material 1 Evening -- 本城 　落武者　八相弱 素材1 夕;-1  
-10101131;Honjo Ochimusha Eight Phases Weak Material 1 Night -- 本城 　落武者　八相弱 素材1 夜;-1  
-10101141;Honjo Ochimusha Eight Phases Weak Material 1 Bell Evening -- 本城 　落武者　八相弱 素材1 鐘宵;-1  
-10101200;Honjo Ochimusha Spear Consumption 1 Default -- 本城 　落武者　槍 消費1 デフォルト;-1  
-10101201;Honjo Ochimusha Spear Material 1 Morning -- 本城 　落武者　槍 素材1 朝;-1  
-10101211;Honjo Ochimusha Spear Material 1 Noon -- 本城 　落武者　槍 素材1 昼;-1  
-10101221;Honjo Ochimusha Spear Material 1 Evening -- 本城 　落武者　槍 素材1 夕;-1  
-10101231;Honjo Ochimusha Spear Material 1 Night -- 本城 　落武者　槍 素材1 夜;-1  
-10101241;Honjo Ochimusha Spear Material 1 Bell Evening -- 本城 　落武者　槍 素材1 鐘宵;-1  
-10101300;Honjo Ochimusha Matchlock Consumption 1 Default -- 本城 　落武者　火縄銃 消費1 デフォルト;-1  
-10101301;Honjo Ochimusha Matchlock Material 1 Morning -- 本城 　落武者　火縄銃 素材1 朝;-1  
-10101311;Honjo Ochimusha Matchlock Material 1 Noon -- 本城 　落武者　火縄銃 素材1 昼;-1  
-10101321;Honjo Ochimusha Matchlock Material 1 Evening -- 本城 　落武者　火縄銃 素材1 夕;-1  
-10101331;Honjo Ochimusha Matchlock Material 1 Night -- 本城 　落武者　火縄銃 素材1 夜;-1  
-10101341;Honjo Ochimusha Matchlock Material 1 Bell Evening -- 本城 　落武者　火縄銃 素材1 鐘宵;-1  
 10101400;Honjo Ochimusha Spear Event On the Bridge -- 本城　落武者　槍　イベント橋の上;51110984  
-10101500;Honjo Ochimusha Hachiso Strong Consumption 1 Default -- 本城　落武者　八相強 消費1 デフォルト;-1  
-10101501;Honjo Ochimusha Hachiso Strong Material 1 Morning -- 本城　落武者　八相強 素材1 朝;-1  
-10101511;Honjo Ochimusha Hachiso Strong Material 1 Noon -- 本城　落武者　八相強 素材1 昼;-1  
-10101521;Honjo Ochimusha Hachiso Strong Material 1 Evening -- 本城　落武者　八相強 素材1 夕;-1  
-10101531;Honjo Ochimusha Hachiso Strong Material 1 Night -- 本城　落武者　八相強 素材1 夜;-1  
-10101541;Honjo Ochimusha Hachiso Strong Material 1 Kaneyoi -- 本城　落武者　八相強 素材1 鐘宵;-1  
-10102000;Dungeon Ochimusha One-handed consumption 1 Default -- 地下牢　落武者　片手 消費1 デフォルト;-1  
-10102001;Dungeon Ochimusha One-handed Material 1 Morning -- 地下牢　落武者　片手 素材1 朝;-1  
-10102011;Dungeon Ochimusha One-handed Material 1 Noon -- 地下牢　落武者　片手 素材1 昼;-1  
-10102021;Dungeon Ochimusha One-handed Material 1 Evening -- 地下牢　落武者　片手 素材1 夕;-1  
-10102031;Dungeon Ochimusha One-handed Material 1 Night -- 地下牢　落武者　片手 素材1 夜;-1  
-10102041;Dungeon Ochimusha One-handed Material 1 Bell Evening -- 地下牢　落武者　片手 素材1 鐘宵;-1  
-10102100;Dungeon Ochimusha Eight Phases Weak Consumption 1 Default -- 地下牢　落武者　八相弱 消費1 デフォルト;-1  
-10102101;Dungeon Ochimusha Eight Phases Weak Material 1 Morning -- 地下牢　落武者　八相弱 素材1 朝;-1  
-10102111;Dungeon Ochimusha Eight Phases Weak Material 1 Noon -- 地下牢　落武者　八相弱 素材1 昼;-1  
-10102121;Dungeon Ochimusha Eight Phases Weak Material 1 Evening -- 地下牢　落武者　八相弱 素材1 夕;-1  
-10102131;Dungeon Ochimusha Eight Phases Weak Material 1 Night -- 地下牢　落武者　八相弱 素材1 夜;-1  
-10102141;Dungeon Ochimusha Eight Phases Weak Material 1 Bell Evening -- 地下牢　落武者　八相弱 素材1 鐘宵;-1  
-10102200;Dungeon Ochimusha Spear Consumption 1 Default -- 地下牢　落武者　槍 消費1 デフォルト;-1  
-10102201;Dungeon Ochimusha Spear Material 1 Morning -- 地下牢　落武者　槍 素材1 朝;-1  
-10102211;Dungeon Ochimusha Spear Material 1 Noon -- 地下牢　落武者　槍 素材1 昼;-1  
-10102221;Dungeon Ochimusha Spear Material 1 Evening -- 地下牢　落武者　槍 素材1 夕;-1  
-10102231;Dungeon Ochimusha Spear Material 1 Night -- 地下牢　落武者　槍 素材1 夜;-1  
-10102241;Dungeon Ochimusha Spear Material 1 Bell Evening -- 地下牢　落武者　槍 素材1 鐘宵;-1  
-10102300;Dungeon Ochimusha Matchlock Consumption 1 Default -- 地下牢　落武者　火縄銃 消費1 デフォルト;-1  
-10102301;Dungeon Ochimusha Matchlock Material 1 Morning -- 地下牢　落武者　火縄銃 素材1 朝;-1  
-10102311;Dungeon Ochimusha Matchlock Material 1 Noon -- 地下牢　落武者　火縄銃 素材1 昼;-1  
-10102321;Dungeon Ochimusha Matchlock Material 1 Evening -- 地下牢　落武者　火縄銃 素材1 夕;-1  
-10102331;Dungeon Ochimusha Matchlock Material 1 Night -- 地下牢　落武者　火縄銃 素材1 夜;-1  
-10102341;Dungeon Ochimusha Matchlock Material 1 Bell Evening -- 地下牢　落武者　火縄銃 素材1 鐘宵;-1  
-10102400;Dungeon Ochimusha Eight Phases Consumption 1 Default -- 地下牢　落武者　八相強 消費1 デフォルト;-1  
-10102401;Dungeon Ochimusha Hachiso Strong Material 1 Morning -- 地下牢　落武者　八相強 素材1 朝;-1  
-10102411;Dungeon Ochimusha Hachiso Strong Material 1 Noon -- 地下牢　落武者　八相強 素材1 昼;-1  
-10102421;Dungeon Ochimusha Hachiso Strong Material 1 Evening -- 地下牢　落武者　八相強 素材1 夕;-1  
-10102431;Dungeon Ochimusha Hachiso Strong Material 1 Night -- 地下牢　落武者　八相強 素材1 夜;-1  
-10102441;Dungeon Ochimusha Hachiso Strong Material 1 Bell Evening -- 地下牢　落武者　八相強 素材1 鐘宵;-1  
-10109000;GC Castle Ochimusha One-handed ① Frame -- GC城下　落武者　片手 ①枠;-1  
-10109100;GC Castle Ochimusha Eight Phases ① Frame -- GC城下　落武者　八相 ①枠;-1  
-10109200;GC Castle Ochimusha Spear ① Frame -- GC城下　落武者　槍 ①枠;-1  
-10109300;GC Castle Ochimusha Matchlock ① Frame -- GC城下　落武者　火縄銃 ①枠;-1  
 10200000;Castle Samurai General_Event ①A -- 城下　侍大将_イベント①A;6760  
 10200001;Castle Samurai General_Event② -- 城下　侍大将_イベント②;6723  
 10200005;Castle Samurai General_Event ①B -- 城下　侍大将_イベント①B;51100905  
@@ -1097,83 +807,22 @@ RowID;name;eventflag
 10202000;Honjo Samurai General_Jinhaori Event In front of the castle tower -- 本城　侍大将_陣羽織　イベント　天守前;6766  
 10202005;Honjo Samurai General_Jinhaori Orbital Replacement Event In front of the castle tower -- 本城　侍大将_陣羽織　周回差し替え　イベント　天守前;51110970  
 10203000;Hidden Prison Samurai General_Tutorial Event -- 隠し牢　侍大将_チュートリアル　イベント;51112920  
-10204000;Honjo Samurai General Internal Work Consumption 1 Default -- 本城　侍大将　内勤 消費1 デフォルト;-1  
-10204001;Honjo Samurai General Internal Work Material 1 Morning -- 本城　侍大将　内勤 素材1 朝;-1  
-10204011;Honjo Samurai General Internal Work Material 1 Noon -- 本城　侍大将　内勤 素材1 昼;-1  
-10204021;Honjo Samurai General Internal Work Material 1 Evening -- 本城　侍大将　内勤 素材1 夕;-1  
-10204031;Honjo Samurai General Office Work Material 1 Night -- 本城　侍大将　内勤 素材1 夜;-1  
-10204041;Honjo Samurai General Internal Work Material 1 Kaneyoi -- 本城　侍大将　内勤 素材1 鐘宵;-1  
-10205000;Hidden prison Tokugawa invasion Samurai general Heavy fish consumption 1 Default -- 隠し牢徳川襲来　侍大将　強雑魚 消費1 デフォルト;-1  
-10205001;Hidden prison Tokugawa invasion Samurai General Strong fish Material 1 Evening -- 隠し牢徳川襲来　侍大将　強雑魚 素材1 夕;-1  
-10205031;Hidden prison Tokugawa invasion Samurai General Strong fish Material 1 Night -- 隠し牢徳川襲来　侍大将　強雑魚 素材1 夜;-1  
-10205041;Hidden prison Tokugawa invasion General Samurai Strong fish Material 1 Bell evening -- 隠し牢徳川襲来　侍大将　強雑魚 素材1 鐘宵;-1  
 10212000;Hidden Prison Samurai General_Four Tenno Events Normal -- 隠し牢　侍大将_四天王　イベント　平常時;6769  
 10212005;Hidden Prison Samurai General_Four Tenno Orbital Replacement Event Normal -- 隠し牢　侍大将_四天王 周回差し替え　イベント　平常時;51112900  
 10212100;Hidden Prison Samurai General_Four Tenno Event Tokugawa -- 隠し牢　侍大将_四天王　イベント　徳川;6786  
 10212105;Hidden Prison Samurai General_Four Tenno Orbital Replacement Event Tokugawa -- 隠し牢　侍大将_四天王　周回差し替え　イベント　徳川;51112910  
-10300000;Temple Centipede Small Proximity Consumption 1 Default -- 寺　ムカデ小　近接 消費1 デフォルト;-1  
-10300001;Temple Centipede Small Proximity Material 1 Morning -- 寺　ムカデ小　近接 素材1 朝;-1  
-10300011;Temple Centipede Small Proximity Material 1 Noon -- 寺　ムカデ小　近接 素材1 昼;-1  
-10300021;Temple Centipede Small Proximity Material 1 Evening -- 寺　ムカデ小　近接 素材1 夕;-1  
-10300031;Temple Centipede Small Proximity Material 1 Night -- 寺　ムカデ小　近接 素材1 夜;-1  
-10300041;Temple Centipede Small Proximity Material 1 Bell Evening -- 寺　ムカデ小　近接 素材1 鐘宵;-1  
-10300100;Temple Centipede Small Horakutama Consumption 1 Default -- 寺　ムカデ小　ほうらく玉 消費1 デフォルト;-1  
-10300101;Temple Centipede Small Horakutama Material 1 Morning -- 寺　ムカデ小　ほうらく玉 素材1 朝;-1  
-10300111;Temple Centipede Small Horakutama Material 1 Noon -- 寺　ムカデ小　ほうらく玉 素材1 昼;-1  
-10300121;Temple Centipede Small Horakutama Material 1 Evening -- 寺　ムカデ小　ほうらく玉 素材1 夕;-1  
-10300131;Temple Centipede Small Horakutama Material 1 Night -- 寺　ムカデ小　ほうらく玉 素材1 夜;-1  
-10300141;Temple Centipede Small Horakutama Material 1 Bell Evening -- 寺　ムカデ小　ほうらく玉 素材1 鐘宵;-1  
-10301000;Valley Centipede Small Proximity Consumption 1 Default -- 渓谷　ムカデ小　近接 消費1 デフォルト;-1  
-10301001;Valley Centipede Small Proximity Material 1 Morning -- 渓谷　ムカデ小　近接 素材1 朝;-1  
-10301011;Valley Centipede Small Proximity Material 1 Noon -- 渓谷　ムカデ小　近接 素材1 昼;-1  
-10301021;Valley Centipede Small Proximity Material 1 Evening -- 渓谷　ムカデ小　近接 素材1 夕;-1  
-10301031;Valley Centipede Small Proximity Material 1 Night -- 渓谷　ムカデ小　近接 素材1 夜;-1  
-10301041;Valley Centipede Small Proximity Material 1 Bell Evening -- 渓谷　ムカデ小　近接 素材1 鐘宵;-1  
-10301100;Valley Centipede Small Houraku Ball Consumption 1 Default -- 渓谷　ムカデ小　ほうらく玉 消費1 デフォルト;-1  
-10301101;Valley Centipede Small Horakutama Material 1 Morning -- 渓谷　ムカデ小　ほうらく玉 素材1 朝;-1  
-10301111;Valley Centipede Small Horakutama Material 1 Noon -- 渓谷　ムカデ小　ほうらく玉 素材1 昼;-1  
-10301121;Valley Centipede Small Horakutama Material 1 Evening -- 渓谷　ムカデ小　ほうらく玉 素材1 夕;-1  
-10301131;Valley Centipede Small Horakutama Material 1 Night -- 渓谷　ムカデ小　ほうらく玉 素材1 夜;-1  
-10301141;Valley Centipede Small Horakutama Material 1 Bell Evening -- 渓谷　ムカデ小　ほうらく玉 素材1 鐘宵;-1  
 10400000;Temple Centipede Large Event ① -- 寺　ムカデ大　イベント①;6772  
 10400001;Temple Centipede Large Event ② -- 寺　ムカデ大　イベント②;52000941  
 10400005;Temple centipede large event lap replacement -- 寺　ムカデ大　イベント周回差し替え;52000945  
-10400100;Temple Centipede University -- 寺　ムカデ大;-1  
-10401000;Valley Centipede Large -- 渓谷　ムカデ大;-1  
 10401100;Valley Centipede Large Event ① -- 渓谷　ムカデ大　イベント①;6774  
 10401101;Valley Centipede Large Event ② -- 渓谷　ムカデ大　イベント②;51700961  
 10401105;Valley Centipede Large Event; Replacement -- 渓谷　ムカデ大　イベント；差し替え;51700965  
 10500000;Samurai Residence Spear Monk Event A -- 武家屋敷　槍僧兵　イベントA;6763  
 10500005;Samurai Residence Spear Monk Event B -- 武家屋敷　槍僧兵　イベントB;51000925  
 10500100;Samurai Residence Spear Monk Soldier x 2 First time only -- 武家屋敷　槍僧兵×2　初回のみ;51000930  
-10500200;Samurai Residence Spear Monk Soldier Consumption 1 Default -- 武家屋敷　槍僧兵 消費1 デフォルト;-1  
-10500201;Samurai Residence Spear Monk Soldier Material 1 Morning -- 武家屋敷　槍僧兵 素材1 朝;-1  
-10500211;Samurai Residence Spear Monk Soldier Material 1 Noon -- 武家屋敷　槍僧兵 素材1 昼;-1  
-10500221;Samurai Residence Spear Monk Soldier Material 1 Evening -- 武家屋敷　槍僧兵 素材1 夕;-1  
-10500231;Samurai Residence Spear Monk Soldier Material 1 Night -- 武家屋敷　槍僧兵 素材1 夜;-1  
-10500241;Samurai Residence Spear Monk Soldier Material 1 Bell Evening -- 武家屋敷　槍僧兵 素材1 鐘宵;-1  
-10501000;Honjo Spear Monk Consumption 1 Default -- 本城　槍僧兵 消費1 デフォルト;-1  
-10501001;Honjo Spear Monk Material 1 Morning -- 本城　槍僧兵 素材1 朝;-1  
-10501011;Honjo Spear Monk Material 1 Noon -- 本城　槍僧兵 素材1 昼;-1  
-10501021;Honjo Spear Monk Material 1 Evening -- 本城　槍僧兵 素材1 夕;-1  
-10501031;Honjo Spear Monk Material 1 Night -- 本城　槍僧兵 素材1 夜;-1  
-10501041;Honjo Spear Monk Soldier Material 1 Bell Evening -- 本城　槍僧兵 素材1 鐘宵;-1  
 10501100;Honjo Spear Monk Event -- 本城　槍僧兵　イベント;51110971  
-10502000;Castle_GC Spear Monk Soldier -- 城下_GC　槍僧兵;-1  
-10503000;Samurai Residence Truth Spear Monk Soldier Consumption 1 Default -- 武家屋敷真相　槍僧兵 消費1 デフォルト;-1  
-10503001;Samurai Residence Truth Spear Monk Soldier Material 1 Morning -- 武家屋敷真相　槍僧兵 素材1 朝;-1  
-10503011;Samurai Residence Truth Spear Monk Soldier Material 1 Noon -- 武家屋敷真相　槍僧兵 素材1 昼;-1  
-10503021;Samurai Residence Truth Spear Monk Soldier Material 1 Evening -- 武家屋敷真相　槍僧兵 素材1 夕;-1  
-10503031;Samurai Residence Truth Spear Monk Soldier Material 1 Night -- 武家屋敷真相　槍僧兵 素材1 夜;-1  
-10503041;Samurai Residence Truth Spear Monk Soldier Material 1 Bell Evening -- 武家屋敷真相　槍僧兵 素材1 鐘宵;-1  
 10600000;Temple Rotating Spearman_Precinct Event -- 寺　回転槍術士_境内　イベント;52000900  
 10600100;Temple Rotating Spearman_Corridor Event -- 寺　回転槍術士_回廊　イベント;52000910  
-10600200;Temple Rotating Spearman Consumption 1 Default -- 寺　回転槍術士 消費1 デフォルト;-1  
-10600201;Temple Rotating Spearman Material 1 Morning -- 寺　回転槍術士 素材1 朝;-1  
-10600211;Temple Rotating Spearman Material 1 Noon -- 寺　回転槍術士 素材1 昼;-1  
-10600221;Temple Rotating Spearman Material 1 Evening -- 寺　回転槍術士 素材1 夕;-1  
-10600231;Temple Rotating Spearman Material 1 Night -- 寺　回転槍術士 素材1 夜;-1  
-10600241;Temple Rotating Spearman Material 1 Bell Evening -- 寺　回転槍術士 素材1 鐘宵;-1  
 10700000;Samurai House Shura Samurai Event A -- 武家屋敷　修羅侍　イベントA;6764  
 10700001;Samurai House Shura Samurai Event -- 武家屋敷　修羅侍　イベント;51000911  
 10700005;Samurai House Shura Samurai Event B -- 武家屋敷　修羅侍　イベントB;51000915  
@@ -1190,335 +839,26 @@ RowID;name;eventflag
 10801000;Submerged City Seven-sided Warrior Event -- 水没都　七面武者　イベント;52500930  
 10802000;Valley Seven-sided Warrior Event -- 渓谷　七面武者　イベント;6743  
 10802005;Valley Seven-sided Warrior Event_Replacement -- 渓谷　七面武者　イベント_周回差し替え;51701030  
-11101000;Valley Handmaiden Aunt Consume 1 Default -- 渓谷　侍女おば 消費1 デフォルト;-1  
-11101001;Valley Handmaiden Aunt Material 1 Morning -- 渓谷　侍女おば 素材1 朝;-1  
-11101011;Valley Handmaiden Aunt Material 1 Noon -- 渓谷　侍女おば 素材1 昼;-1  
-11101021;Valley Handmaiden Aunt Material 1 Evening -- 渓谷　侍女おば 素材1 夕;-1  
-11101031;Valley Handmaiden Aunt Material 1 Night -- 渓谷　侍女おば 素材1 夜;-1  
-11101041;Valley Handmaiden Aunt Material 1 Bell Evening -- 渓谷　侍女おば 素材1 鐘宵;-1  
-11105000;Honjo Handmaiden Aunt Consumption 1 Default -- 本城　侍女おば 消費1 デフォルト;-1  
-11105001;Honjo Handmaiden Aunt Material 1 Morning -- 本城　侍女おば 素材1 朝;-1  
-11105011;Honjo Handmaiden Aunt Material 1 Noon -- 本城　侍女おば 素材1 昼;-1  
-11105021;Honjo Handmaiden Aunt Material 1 Evening -- 本城　侍女おば 素材1 夕;-1  
-11105031;Honjo Handmaiden Aunt Material 1 Night -- 本城　侍女おば 素材1 夜;-1  
-11105041;Honjo Handmaiden Aunt Material 1 Bell Evening -- 本城　侍女おば 素材1 鐘宵;-1  
-11109000;GC Castle Handmaiden Aunt Definite Doro -- GC城下　侍女おば　確ドロ;-1  
-11200000;Castle Lookout Consumption 1 Default -- 城下　見張り番 消費1 デフォルト;-1  
-11200001;Castle Lookout Material 1 Morning -- 城下　見張り番 素材1 朝;-1  
-11200011;Castle Lookout Material 1 Noon -- 城下　見張り番 素材1 昼;-1  
-11200021;Castle Lookout Material 1 Evening -- 城下　見張り番 素材1 夕;-1  
-11200031;Castle Lookout Material 1 Night -- 城下　見張り番 素材1 夜;-1  
-11200041;Castle Lookout Material 1 Bell Evening -- 城下　見張り番 素材1 鐘宵;-1  
-11201000;Castle Tokugawa invasion Lookout number Consumption 1 Default -- 城下徳川襲来　見張り番 消費1 デフォルト;-1  
-11201001;Castle Tokugawa Invasion Lookout Material 1 Night -- 城下徳川襲来　見張り番 素材1 夜;-1  
-11201041;Invasion of the castle Tokugawa Watchman Material 1 Kaneyoi -- 城下徳川襲来　見張り番 素材1 鐘宵;-1  
-11202000;Honjo Lookout Consumption 1 Default -- 本城　見張り番 消費1 デフォルト;-1  
-11202001;Honjo Lookout Material 1 Morning -- 本城　見張り番 素材1 朝;-1  
-11202011;Honjo Lookout Material 1 Noon -- 本城　見張り番 素材1 昼;-1  
-11202021;Honjo Lookout Material 1 Evening -- 本城　見張り番 素材1 夕;-1  
-11202031;Honjo Lookout Material 1 Night -- 本城　見張り番 素材1 夜;-1  
-11202041;Honjo Lookout Material 1 Kaneyoi -- 本城　見張り番 素材1 鐘宵;-1  
-11204000;Hidden Prison Lookout Consumption 1 Default -- 隠し牢　見張り番 消費1 デフォルト;-1  
-11204001;Hidden prison watchman Material 1 Morning -- 隠し牢　見張り番 素材1 朝;-1  
-11204011;Hidden prison watchman Material 1 Noon -- 隠し牢　見張り番 素材1 昼;-1  
-11204021;Hidden prison watchman Material 1 Evening -- 隠し牢　見張り番 素材1 夕;-1  
-11204031;Hidden Prison Lookout Material 1 Night -- 隠し牢　見張り番 素材1 夜;-1  
-11204041;Hidden prison watchman Material 1 Bell evening -- 隠し牢　見張り番 素材1 鐘宵;-1  
 11300000;Temple Nanban Armor Event ① -- 寺　南蛮甲冑　イベント①;6771  
 11300001;Temple Nanban Armor Event ② -- 寺　南蛮甲冑　イベント②;6715  
 11300005;Temple Nanban armor event replacement -- 寺　南蛮甲冑　イベント差し替え;52000925  
-11400000;Valley Earthen Wall Soldier Consumption 1 Default -- 渓谷　土塀兵 消費1 デフォルト;-1  
-11400001;Valley Earthen Wall Soldier Material 1 Morning -- 渓谷　土塀兵 素材1 朝;-1  
-11400011;Valley Earthen Wall Soldier Material 1 Noon -- 渓谷　土塀兵 素材1 昼;-1  
-11400021;Valley Earthen Wall Soldier Material 1 Evening -- 渓谷　土塀兵 素材1 夕;-1  
-11400031;Valley Earthen Wall Soldier Material 1 Night -- 渓谷　土塀兵 素材1 夜;-1  
-11400041;Valley Earthen Wall Soldier Material 1 Bell Evening -- 渓谷　土塀兵 素材1 鐘宵;-1  
-11510000;Submerged City Innsmouth Dog Consumption 1 Default -- 水没都　インスマウス犬 消費1 デフォルト;-1  
-11800000;Castle Lower Man Mallet Consumption 1 Default -- 城下　下男　木槌 消費1 デフォルト;-1  
-11800001;Castle Shimoo Mallet Material 1 Morning -- 城下　下男　木槌 素材1 朝;-1  
-11800011;Castle Shimoo Mallet Material 1 Noon -- 城下　下男　木槌 素材1 昼;-1  
-11800021;Castle Shimoo Mallet Material 1 Evening -- 城下　下男　木槌 素材1 夕;-1  
-11800031;Castle Shimoo Mallet Material 1 Night -- 城下　下男　木槌 素材1 夜;-1  
-11800041;Castle lower man mallet Material 1 Bell evening -- 城下　下男　木槌 素材1 鐘宵;-1  
-11800100;Castle Man Shiman Gold Crusher Consumption 1 Default -- 城下　下男　金砕棒 消費1 デフォルト;-1  
-11800101;Castle Shimoo Gold Crushing Stick Material 1 Morning -- 城下　下男　金砕棒 素材1 朝;-1  
 11800111;Castle man;0  
-11800121;Castle Shimoo Gold Crushing Stick Material 1 Evening -- 城下　下男　金砕棒 素材1 夕;-1  
-11800131;Castle Lower Man Gold Crushing Stick Material 1 Night -- 城下　下男　金砕棒 素材1 夜;-1  
-11800141;Castle Shimoo Gold Crushing Stick Material 1 Bell Evening -- 城下　下男　金砕棒 素材1 鐘宵;-1  
 11801000;Honjo Shitao Bell (Armor) Defeated for the first time -- 本城　下男　鐘（鎧） 初回撃破;51110972  
-11801100;Honjo Shimoo Mallet Consumption 1 Default -- 本城　下男　木槌 消費1 デフォルト;-1  
-11801101;Honjo Shimoo Mallet Material 1 Morning -- 本城　下男　木槌 素材1 朝;-1  
-11801111;Honjo Shimoo Mallet Material 1 Noon -- 本城　下男　木槌 素材1 昼;-1  
-11801121;Honjo Shimoo Mallet Material 1 Evening -- 本城　下男　木槌 素材1 夕;-1  
-11801131;Honjo Shimoo Mallet Material 1 Night -- 本城　下男　木槌 素材1 夜;-1  
-11801141;Honjo Shitao Hammer Material 1 Bell Evening -- 本城　下男　木槌 素材1 鐘宵;-1  
-11801200;Honjo Shimoo Bell + Armor Consumption 1 Default -- 本城　下男　鐘+鎧 消費1 デフォルト;-1  
-11801201;Honjo Shitao Bell + Armor Material 1 Morning -- 本城　下男　鐘+鎧 素材1 朝;-1  
-11801211;Honjo Shitao Bell + Armor Material 1 Noon -- 本城　下男　鐘+鎧 素材1 昼;-1  
-11801221;Honjo Shitao Bell + Armor Material 1 Evening -- 本城　下男　鐘+鎧 素材1 夕;-1  
-11801231;Honjo Shitao Bell + Armor Material 1 Night -- 本城　下男　鐘+鎧 素材1 夜;-1  
-11801241;Honjo Shitao Bell + Armor Material 1 Bell Evening -- 本城　下男　鐘+鎧 素材1 鐘宵;-1  
 11802000;Terashita Otoko Shield Event -- 寺　下男　盾　イベント;52000930  
-11803100;Terashita Otoko Mallet Consumption 1 Default -- 寺　下男　木槌 消費1 デフォルト;-1  
-11803101;Terashita Otoko Mallet Material 1 Morning -- 寺　下男　木槌 素材1 朝;-1  
-11803111;Terashita Otoko Mallet Material 1 Noon -- 寺　下男　木槌 素材1 昼;-1  
-11803121;Terashita Otoko Mallet Material 1 Evening -- 寺　下男　木槌 素材1 夕;-1  
-11803131;Terashita Otoko Mallet Material 1 Night -- 寺　下男　木槌 素材1 夜;-1  
-11803141;Terashita Otoko Hammer Material 1 Bell Evening -- 寺　下男　木槌 素材1 鐘宵;-1  
-11803200;Terashita Otoko Gold Crusher Consumption 1 Default -- 寺　下男　金砕棒 消費1 デフォルト;-1  
-11803201;Terashita Otoko Gold Crushing Stick Material 1 Morning -- 寺　下男　金砕棒 素材1 朝;-1  
-11803211;Terashita Otoko Kinbō Material 1 Noon -- 寺　下男　金砕棒 素材1 昼;-1  
-11803221;Terashita Otoko Gold Crushing Stick Material 1 Evening -- 寺　下男　金砕棒 素材1 夕;-1  
-11803231;Terashita Otoko Gold Crushing Stick Material 1 Night -- 寺　下男　金砕棒 素材1 夜;-1  
-11803241;Terashita Otoko Kinbō Material 1 Kaneyoi -- 寺　下男　金砕棒 素材1 鐘宵;-1  
-11803400;Terashita Otoko Shield Consumption 1 Default -- 寺　下男　盾 消費1 デフォルト;-1  
-11803401;Terashita Otoko Shield Material 1 Morning -- 寺　下男　盾 素材1 朝;-1  
-11803411;Terashita Otoko Shield Material 1 Noon -- 寺　下男　盾 素材1 昼;-1  
-11803421;Terashita Otoko Shield Material 1 Evening -- 寺　下男　盾 素材1 夕;-1  
-11803431;Terashita Otoko Shield Material 1 Night -- 寺　下男　盾 素材1 夜;-1  
-11803441;Terashita Otoko Shield Material 1 Bell Evening -- 寺　下男　盾 素材1 鐘宵;-1  
-11804000;Hidden prison man mallet consumption 1 default -- 隠し牢　下男　木槌 消費1 デフォルト;-1  
-11804001;Hidden prison man mallet material 1 morning -- 隠し牢　下男　木槌 素材1 朝;-1  
-11804011;Hidden prison man mallet material 1 noon -- 隠し牢　下男　木槌 素材1 昼;-1  
-11804021;Hidden prison man mallet material 1 evening -- 隠し牢　下男　木槌 素材1 夕;-1  
-11804031;Hidden prison man mallet material 1 night -- 隠し牢　下男　木槌 素材1 夜;-1  
-11804041;Hidden prison man mallet Material 1 Bell evening -- 隠し牢　下男　木槌 素材1 鐘宵;-1  
-11804100;Hidden Prison Man Gold Crusher Consumption 1 Default -- 隠し牢　下男　金砕棒 消費1 デフォルト;-1  
-11804101;Hidden Prison Man Gold Crushing Stick Material 1 Morning -- 隠し牢　下男　金砕棒 素材1 朝;-1  
-11804111;Hidden Prison Man Gold Crushing Stick Material 1 Noon -- 隠し牢　下男　金砕棒 素材1 昼;-1  
-11804121;Hidden Prison Man Gold Crushing Stick Material 1 Evening -- 隠し牢　下男　金砕棒 素材1 夕;-1  
-11804131;Hidden Prison Man Gold Crushing Stick Material 1 Night -- 隠し牢　下男　金砕棒 素材1 夜;-1  
-11804141;Hidden Prison Man Gold Crushing Stick Material 1 Bell Evening -- 隠し牢　下男　金砕棒 素材1 鐘宵;-1  
-11805000;Samurai Residence Shimoo Mallet Consumption 1 Default -- 武家屋敷　下男　木槌 消費1 デフォルト;-1  
-11805001;Samurai residence Shimoo mallet Material 1 Morning -- 武家屋敷　下男　木槌 素材1 朝;-1  
-11805011;Samurai residence Shimoo mallet Material 1 Noon -- 武家屋敷　下男　木槌 素材1 昼;-1  
-11805021;Samurai residence Shimoo mallet Material 1 Evening -- 武家屋敷　下男　木槌 素材1 夕;-1  
-11805031;Samurai residence Shimoo mallet Material 1 Night -- 武家屋敷　下男　木槌 素材1 夜;-1  
-11805041;Samurai residence Shimoo wooden mallet Material 1 Kaneyoi -- 武家屋敷　下男　木槌 素材1 鐘宵;-1  
-11805100;Samurai Residence Shimoo Gold Crusher Consumption 1 Default -- 武家屋敷　下男　金砕棒 消費1 デフォルト;-1  
-11805101;Samurai Residence Shimoo Gold Crushing Stick Material 1 Morning -- 武家屋敷　下男　金砕棒 素材1 朝;-1  
-11805111;Samurai Residence Shimoo Gold Crushing Stick Material 1 Noon -- 武家屋敷　下男　金砕棒 素材1 昼;-1  
-11805121;Samurai Residence Shimoo Gold Crushing Stick Material 1 Evening -- 武家屋敷　下男　金砕棒 素材1 夕;-1  
-11805131;Samurai Residence Shimoo Gold Crushing Stick Material 1 Night -- 武家屋敷　下男　金砕棒 素材1 夜;-1  
-11805141;Samurai Residence Shimoo Gold Crushing Stick Material 1 Kaneyoi -- 武家屋敷　下男　金砕棒 素材1 鐘宵;-1  
-11806000;Honjo Tokugawa Invasion Lower Man Mallet Consumption 1 Default -- 本城徳川襲来　下男　木槌 消費1 デフォルト;-1  
-11806001;Honjo Tokugawa Invasion Lower Man Mallet Material 1 Morning -- 本城徳川襲来　下男　木槌 素材1 朝;-1  
-11806011;Honjo Tokugawa Invasion Lower Man Mallet Material 1 Noon -- 本城徳川襲来　下男　木槌 素材1 昼;-1  
-11806021;Honjo Tokugawa Invasion Lower Man Mallet Material 1 Evening -- 本城徳川襲来　下男　木槌 素材1 夕;-1  
-11806031;Honjo Tokugawa Invasion Lower Man Mallet Material 1 Night -- 本城徳川襲来　下男　木槌 素材1 夜;-1  
-11806041;Honjo Tokugawa Invasion Lower Man Hammer Material 1 Bell Evening -- 本城徳川襲来　下男　木槌 素材1 鐘宵;-1  
-11806100;Honjo Tokugawa Invasion Lower Man Gold Crushing Stick Consumption 1 Default -- 本城徳川襲来　下男　金砕棒 消費1 デフォルト;-1  
-11806101;Honjo Tokugawa Invasion Lower Man Gold Crushing Stick Material 1 Morning -- 本城徳川襲来　下男　金砕棒 素材1 朝;-1  
-11806111;Honjo Tokugawa Invasion Lower Man Gold Crushing Stick Material 1 Noon -- 本城徳川襲来　下男　金砕棒 素材1 昼;-1  
-11806121;Honjo Tokugawa Invasion Lower Man Gold Crushing Stick Material 1 Evening -- 本城徳川襲来　下男　金砕棒 素材1 夕;-1  
-11806131;Honjo Tokugawa Invasion Lower Man Gold Crushing Stick Material 1 Night -- 本城徳川襲来　下男　金砕棒 素材1 夜;-1  
-11806141;Honjo Tokugawa Invasion Lower Man Gold Crushing Stick Material 1 Kaneyoi -- 本城徳川襲来　下男　金砕棒 素材1 鐘宵;-1  
-11807000;Samurai Residence Truth Part 2 Mallet Consumption 1 Default -- 武家屋敷真相　下男　木槌 消費1 デフォルト;-1  
-11807001;Samurai Residence Truth Part 2 Mallet Material 1 Morning -- 武家屋敷真相　下男　木槌 素材1 朝;-1  
-11807011;Samurai Residence Truth Part 2 Mallet Material 1 Noon -- 武家屋敷真相　下男　木槌 素材1 昼;-1  
-11807021;Samurai Residence Truth Part 2 Mallet Material 1 Evening -- 武家屋敷真相　下男　木槌 素材1 夕;-1  
-11807031;Samurai Residence Truth Part 2 Mallet Material 1 Night -- 武家屋敷真相　下男　木槌 素材1 夜;-1  
-11807041;Samurai Residence Truth Part 2 Hammer Material 1 Bell Evening -- 武家屋敷真相　下男　木槌 素材1 鐘宵;-1  
-11807100;Samurai Residence Truth Part 2 Gold Crushing Stick Consumption 1 Default -- 武家屋敷真相　下男　金砕棒 消費1 デフォルト;-1  
-11807101;Samurai Residence Truth Part 2 Gold Crushing Stick Material 1 Morning -- 武家屋敷真相　下男　金砕棒 素材1 朝;-1  
-11807111;Samurai Residence Truth Part 2 Gold Crushing Stick Material 1 Noon -- 武家屋敷真相　下男　金砕棒 素材1 昼;-1  
-11807121;Samurai Residence Truth Part 2 Gold Crushing Stick Material 1 Evening -- 武家屋敷真相　下男　金砕棒 素材1 夕;-1  
-11807131;Samurai Residence Truth Part 2 Gold Crushing Stick Material 1 Night -- 武家屋敷真相　下男　金砕棒 素材1 夜;-1  
-11807141;Samurai Residence Truth Part 2 Kanabō Material 1 Kaneyoi -- 武家屋敷真相　下男　金砕棒 素材1 鐘宵;-1  
-11807200;Samurai Residence Truth Part 2 Gold Crushing Stick + Armor Consumption 1 Default -- 武家屋敷真相　下男　金砕棒+鎧 消費1 デフォルト;-1  
-11807201;Samurai Residence Truth Part 2 Gold Crushing Stick + Armor Material 1 Morning -- 武家屋敷真相　下男　金砕棒+鎧 素材1 朝;-1  
-11807211;Samurai Residence Truth Part 2 Gold Crushing Stick + Armor Material 1 Noon -- 武家屋敷真相　下男　金砕棒+鎧 素材1 昼;-1  
-11807221;Samurai Residence Truth Part 2 Gold Crushing Stick + Armor Material 1 Evening -- 武家屋敷真相　下男　金砕棒+鎧 素材1 夕;-1  
-11807231;Samurai Residence Truth Part 2 Gold Crushing Stick + Armor Material 1 Night -- 武家屋敷真相　下男　金砕棒+鎧 素材1 夜;-1  
-11807241;Samurai Residence Truth Part 2 Gold Crushing Stick + Armor Material 1 Bell Evening -- 武家屋敷真相　下男　金砕棒+鎧 素材1 鐘宵;-1  
-11807300;Samurai Residence Truth Part 2 Shield Consumption 1 Default -- 武家屋敷真相　下男　盾 消費1 デフォルト;-1  
-11807301;Samurai Residence Truth Part 2 Shield Material 1 Morning -- 武家屋敷真相　下男　盾 素材1 朝;-1  
-11807311;Samurai Residence Truth Part 2 Shield Material 1 Noon -- 武家屋敷真相　下男　盾 素材1 昼;-1  
-11807321;Samurai Residence Truth Part 2 Shield Material 1 Evening -- 武家屋敷真相　下男　盾 素材1 夕;-1  
-11807331;Samurai Residence Truth Part 2 Shield Material 1 Night -- 武家屋敷真相　下男　盾 素材1 夜;-1  
-11807341;Samurai Residence Truth Part 2 Shield Material 1 Bell Evening -- 武家屋敷真相　下男　盾 素材1 鐘宵;-1  
-11810000;Sick village lower man zombie mallet consumption 1 default -- 病み村　下男ゾンビ　木槌 消費1 デフォルト;-1  
-11810001;Sick village lower man zombie mallet material 1 morning -- 病み村　下男ゾンビ　木槌 素材1 朝;-1  
-11810011;Sick village lower man zombie mallet material 1 noon -- 病み村　下男ゾンビ　木槌 素材1 昼;-1  
-11810021;Sick village lower man zombie mallet material 1 evening -- 病み村　下男ゾンビ　木槌 素材1 夕;-1  
-11810031;Sick village lower man zombie mallet material 1 night -- 病み村　下男ゾンビ　木槌 素材1 夜;-1  
-11810041;Sick village lower man zombie mallet material 1 bell evening -- 病み村　下男ゾンビ　木槌 素材1 鐘宵;-1  
-11810100;Sick Village Shimoo Zombie Gold Crusher Consumption 1 Default -- 病み村　下男ゾンビ　金砕棒 消費1 デフォルト;-1  
-11810101;Sick Village Shimoo Zombie Gold Crushing Stick Material 1 Morning -- 病み村　下男ゾンビ　金砕棒 素材1 朝;-1  
-11810111;Sick Village Shimoo Zombie Gold Crushing Stick Material 1 Noon -- 病み村　下男ゾンビ　金砕棒 素材1 昼;-1  
-11810121;Sick Village Shimoo Zombie Gold Crushing Stick Material 1 Evening -- 病み村　下男ゾンビ　金砕棒 素材1 夕;-1  
-11810131;Sick Village Shimoo Zombie Gold Crushing Stick Material 1 Night -- 病み村　下男ゾンビ　金砕棒 素材1 夜;-1  
-11810141;Sick Village Shimoo Zombie Gold Crushing Stick Material 1 Kaneyoi -- 病み村　下男ゾンビ　金砕棒 素材1 鐘宵;-1  
-11810200;Sick village lower man zombie bell consumption 1 default -- 病み村　下男ゾンビ　鐘 消費1 デフォルト;-1  
-11810201;Sick village lower man zombie bell material 1 morning -- 病み村　下男ゾンビ　鐘 素材1 朝;-1  
-11810211;Sick village lower man zombie bell material 1 noon -- 病み村　下男ゾンビ　鐘 素材1 昼;-1  
-11810221;Sick village lower man zombie bell material 1 evening -- 病み村　下男ゾンビ　鐘 素材1 夕;-1  
-11810231;Sick Village Lower Man Zombie Bell Material 1 Night -- 病み村　下男ゾンビ　鐘 素材1 夜;-1  
-11810241;Sick village lower man zombie bell material 1 bell evening -- 病み村　下男ゾンビ　鐘 素材1 鐘宵;-1  
-11810300;Sick village lower man zombie bell + armor consumption 1 default -- 病み村　下男ゾンビ　鐘+鎧 消費1 デフォルト;-1  
-11810301;Sick village lower man zombie bell + armor material 1 morning -- 病み村　下男ゾンビ　鐘+鎧 素材1 朝;-1  
-11810311;Sick village lower man zombie bell + armor material 1 noon -- 病み村　下男ゾンビ　鐘+鎧 素材1 昼;-1  
-11810321;Sick village lower man zombie bell + armor material 1 evening -- 病み村　下男ゾンビ　鐘+鎧 素材1 夕;-1  
-11810331;Sick Village Lower Man Zombie Bell + Armor Material 1 Night -- 病み村　下男ゾンビ　鐘+鎧 素材1 夜;-1  
-11810341;Sick village lower man zombie bell + armor material 1 bell evening -- 病み村　下男ゾンビ　鐘+鎧 素材1 鐘宵;-1  
 11900000;Valley Valley Enemy Female Sniper_Nakasu Event -- 渓谷　谷敵　女スナイパー_中洲　イベント;6773  
 11900005;Valley Valley Enemy Female Sniper_Nakasu Event: Replacement -- 渓谷　谷敵　女スナイパー_中洲　イベント：差し替え;51701015  
-11900100;Valley Valley Enemy Normal Consumption 1 Default -- 渓谷　谷敵　通常 消費1 デフォルト;-1  
-11900101;Valley Valley Enemy Normal Material 1 Morning -- 渓谷　谷敵　通常 素材1 朝;-1  
-11900111;Valley Valley Enemy Normal Material 1 Noon -- 渓谷　谷敵　通常 素材1 昼;-1  
-11900121;Valley Valley Enemy Normal Material 1 Evening -- 渓谷　谷敵　通常 素材1 夕;-1  
-11900131;Valley Valley Enemy Normal Material 1 Night -- 渓谷　谷敵　通常 素材1 夜;-1  
-11900141;Valley Valley Enemy Normal Material 1 Bell Evening -- 渓谷　谷敵　通常 素材1 鐘宵;-1  
 11900210;Valley Valley Enemy Shotgun Event -- 渓谷　谷敵　散弾衆　イベント;51700970  
-11900300;Valley Valley Enemy Cannon Consumption 1 Default -- 渓谷　谷敵　大砲 消費1 デフォルト;-1  
-11900301;Valley Valley Enemy Cannon Material 1 Morning -- 渓谷　谷敵　大砲 素材1 朝;-1  
-11900311;Valley Valley Enemy Cannon Material 1 Noon -- 渓谷　谷敵　大砲 素材1 昼;-1  
-11900321;Valley Valley Enemy Cannon Material 1 Evening -- 渓谷　谷敵　大砲 素材1 夕;-1  
-11900331;Valley Valley Enemy Cannon Material 1 Night -- 渓谷　谷敵　大砲 素材1 夜;-1  
-11900341;Valley Valley Enemy Cannon Material 1 Bell Evening -- 渓谷　谷敵　大砲 素材1 鐘宵;-1  
-11900400;Valley Valley Enemy Female Sniper -- 渓谷　谷敵　女スナイパー;-1  
-11900500;Valley Valley Enemy Shotgun Consumption 1 Default -- 渓谷　谷敵　散弾 消費1 デフォルト;-1  
-11900501;Valley Valley Enemy Shotgun Material 1 Morning -- 渓谷　谷敵　散弾 素材1 朝;-1  
-11900511;Valley Valley Enemy Shotgun Material 1 Noon -- 渓谷　谷敵　散弾 素材1 昼;-1  
-11900521;Valley Valley Enemy Shotgun Material 1 Evening -- 渓谷　谷敵　散弾 素材1 夕;-1  
-11900531;Valley Valley Enemy Shotgun Material 1 Night -- 渓谷　谷敵　散弾 素材1 夜;-1  
-11900541;Valley Valley Enemy Shotgun Material 1 Bell Evening -- 渓谷　谷敵　散弾 素材1 鐘宵;-1  
-11901000;Castle Valley Enemy Cannon Consumption 1 Default -- 城下　谷敵　大砲 消費1 デフォルト;-1  
-11901001;Castle Valley Enemy Cannon Material 1 Morning -- 城下　谷敵　大砲 素材1 朝;-1  
-11901011;Castle Valley Enemy Cannon Material 1 Noon -- 城下　谷敵　大砲 素材1 昼;-1  
-11901021;Castle Valley Enemy Cannon Material 1 Evening -- 城下　谷敵　大砲 素材1 夕;-1  
-11901031;Castle Valley Enemy Cannon Material 1 Night -- 城下　谷敵　大砲 素材1 夜;-1  
-11901041;Castle Valley Enemy Cannon Material 1 Bell Evening -- 城下　谷敵　大砲 素材1 鐘宵;-1  
 11901100;Valley_Lower Valley Enemy Female Sniper_Wide Valley Lower Event -- 渓谷_下層　谷敵　女スナイパー_広い谷下層　イベント;6775  
 11901105;Valley_Lower Valley Enemy Female Sniper_Wide Valley Lower Layer Event Replacement -- 渓谷_下層　谷敵　女スナイパー_広い谷下層　イベント差し替え;51701025  
-11901200;Valley_Lower Valley Enemy Female Sniper -- 渓谷_下層　谷敵　女スナイパー;-1  
-11901300;Lower Valley Valley Enemy Cannon Consumption 1 Default -- 渓谷下層　谷敵　大砲 消費1 デフォルト;-1  
-11901301;Lower Valley Valley Enemy Cannon Material 1 Morning -- 渓谷下層　谷敵　大砲 素材1 朝;-1  
-11901311;Lower Valley Valley Enemy Cannon Material 1 Noon -- 渓谷下層　谷敵　大砲 素材1 昼;-1  
-11901321;Lower Valley Valley Enemy Cannon Material 1 Evening -- 渓谷下層　谷敵　大砲 素材1 夕;-1  
-11901331;Lower Valley Valley Enemy Cannon Material 1 Night -- 渓谷下層　谷敵　大砲 素材1 夜;-1  
-11901341;Lower Valley Valley Enemy Cannon Material 1 Bell Evening -- 渓谷下層　谷敵　大砲 素材1 鐘宵;-1  
 11902000;Castle_Valley Enemy Cannon First time -- 城下_谷敵　大砲初回;51100940  
-11903000;Honjo Valley Enemy Cannon Consumption 1 Default -- 本城　谷敵　大砲 消費1 デフォルト;-1  
-11903001;Honjo Valley Enemy Cannon Material 1 Morning -- 本城　谷敵　大砲 素材1 朝;-1  
-11903011;Honjo Valley Enemy Cannon Material 1 Noon -- 本城　谷敵　大砲 素材1 昼;-1  
-11903021;Honjo Valley Enemy Cannon Material 1 Evening -- 本城　谷敵　大砲 素材1 夕;-1  
-11903031;Honjo Valley Enemy Cannon Material 1 Night -- 本城　谷敵　大砲 素材1 夜;-1  
-11903041;Honjo Valley Enemy Cannon Material 1 Bell Evening -- 本城　谷敵　大砲 素材1 鐘宵;-1  
-12000000;Temple Sokushinbutsu Centipede Consumption 1 Default -- 寺　即身仏 ムカデ 消費1 デフォルト;-1  
-12001001;Temple Sokushinbutsu Centipede Material 1 Morning -- 寺　即身仏 ムカデ 素材1 朝;-1  
-12001011;Temple Sokushinbutsu Centipede Material 1 Noon -- 寺　即身仏 ムカデ 素材1 昼;-1  
-12001021;Temple Sokushinbutsu Centipede Material 1 Evening -- 寺　即身仏 ムカデ 素材1 夕;-1  
-12001031;Temple Sokushinbutsu Centipede Material 1 Night -- 寺　即身仏 ムカデ 素材1 夜;-1  
-12001041;Temple Sokushinbutsu Centipede Material 1 Bell Evening -- 寺　即身仏 ムカデ 素材1 鐘宵;-1  
-12100000;Temple Sokushinbutsu Gero Consumption 1 Default -- 寺　即身仏　ゲロ 消費1 デフォルト;-1  
-12100001;Temple Sokushinbutsu Vomiting Material 1 Morning -- 寺　即身仏　ゲロ 素材1 朝;-1  
-12100011;Temple Sokushinbutsu Vomiting Material 1 Noon -- 寺　即身仏　ゲロ 素材1 昼;-1  
-12100021;Temple Sokushinbutsu Vomiting Material 1 Evening -- 寺　即身仏　ゲロ 素材1 夕;-1  
-12100031;Temple Sokushinbutsu Vomiting Material 1 Night -- 寺　即身仏　ゲロ 素材1 夜;-1  
-12100041;Temple Sokushinbutsu Vomiting Material 1 Bell Evening -- 寺　即身仏　ゲロ 素材1 鐘宵;-1  
-12200000;Temple Temple Small Fish Fist Consumption 1 Default -- 寺　寺雑魚　拳 消費1 デフォルト;-1  
-12200001;Temple Temple miscellaneous fish fist Material 1 Morning -- 寺　寺雑魚　拳 素材1 朝;-1  
-12200011;Temple Temple miscellaneous fish fist Material 1 Noon -- 寺　寺雑魚　拳 素材1 昼;-1  
-12200021;Temple Temple miscellaneous fish fist Material 1 Evening -- 寺　寺雑魚　拳 素材1 夕;-1  
-12200031;Temple Temple Small Fish Fist Material 1 Night -- 寺　寺雑魚　拳 素材1 夜;-1  
-12200041;Temple Temple miscellaneous fish fist Material 1 Bell evening -- 寺　寺雑魚　拳 素材1 鐘宵;-1  
-12200100;Temple Temple Small Fish Surgeon Consumption 1 Default -- 寺　寺雑魚　術師 消費1 デフォルト;-1  
-12200101;Temple Temple miscellaneous fish surgeon Material 1 Morning -- 寺　寺雑魚　術師 素材1 朝;-1  
-12200111;Temple Temple miscellaneous fish surgeon Material 1 Noon -- 寺　寺雑魚　術師 素材1 昼;-1  
-12200121;Temple Temple miscellaneous fish surgeon Material 1 Evening -- 寺　寺雑魚　術師 素材1 夕;-1  
-12200131;Temple Temple Small Fish Surgeon Material 1 Night -- 寺　寺雑魚　術師 素材1 夜;-1  
-12200141;Temple Temple miscellaneous fish surgeon Material 1 Bell evening -- 寺　寺雑魚　術師 素材1 鐘宵;-1  
-12200200;Temple Temple miscellaneous fish Tin cane Consumption 1 Default -- 寺　寺雑魚　錫杖 消費1 デフォルト;-1  
-12200201;Temple Temple miscellaneous fish tin cane Material 1 Morning -- 寺　寺雑魚　錫杖 素材1 朝;-1  
-12200211;Temple Temple miscellaneous fish Khakkhara Material 1 Noon -- 寺　寺雑魚　錫杖 素材1 昼;-1  
-12200221;Temple Temple miscellaneous fish tin cane Material 1 Evening -- 寺　寺雑魚　錫杖 素材1 夕;-1  
-12200231;Temple Temple miscellaneous fish Khakkhara Material 1 Night -- 寺　寺雑魚　錫杖 素材1 夜;-1  
-12200241;Temple Temple miscellaneous fish Khakkhara Material 1 Bell evening -- 寺　寺雑魚　錫杖 素材1 鐘宵;-1  
 12500000;Valley Yasha Ape genus _ dual wield monkey mountain event -- 渓谷　夜叉猿の眷属_二刀　猿山の方　イベント;51700931  
 12500005;Valley Yasha Ape&#39;s genus_two swords one person event -- 渓谷　夜叉猿の眷属_二刀　一匹の方　イベント;51700935  
-12500100;Valley Yasha Ape&#39;s genus Bare hand consumption 1 Default for monkey dumplings -- 渓谷　夜叉猿の眷属　素手 消費1 デフォルト 猿団子用;-1  
 12500110;Valley Yasha Ape Monkey Dumpling Event -- 渓谷　夜叉猿の眷属　猿団子　イベント;51700980  
-12501100;Valley Yasha Ape&#39;s genus Bare hand consumption 1 Default -- 渓谷　夜叉猿の眷属　素手 消費1 デフォルト;-1  
-12501200;Valley Yasha Ape&#39;s sword consumption 1 default -- 渓谷　夜叉猿の眷属　刀 消費1 デフォルト;-1  
-12501300;Valley Yasha Ape Matchlock Consumption 1 Default -- 渓谷　夜叉猿の眷属　火縄銃 消費1 デフォルト;-1  
-12501400;Valley Yasha Ape&#39;s genus Two swords Consume 1 Default -- 渓谷　夜叉猿の眷属　二刀 消費1 デフォルト;-1  
-12501401;Valley Yasha Ape&#39;s genus Two swords Material 1 Morning -- 渓谷　夜叉猿の眷属　二刀 素材1 朝;-1  
-12501411;Valley Yasha Ape&#39;s genus Two swords Material 1 Noon -- 渓谷　夜叉猿の眷属　二刀 素材1 昼;-1  
-12501421;Valley Yasha Ape&#39;s genus Two swords Material 1 Evening -- 渓谷　夜叉猿の眷属　二刀 素材1 夕;-1  
-12501431;Valley Yasha Monkey&#39;s genus Two swords Material 1 Night -- 渓谷　夜叉猿の眷属　二刀 素材1 夜;-1  
-12501441;Valley Yasha Ape&#39;s genus Two swords Material 1 Bell evening -- 渓谷　夜叉猿の眷属　二刀 素材1 鐘宵;-1  
-12502100;Valley_Lower Yasha Ape&#39;s genus Bare hand consumption 1 Default -- 渓谷_下層　夜叉猿の眷属　素手 消費1 デフォルト;-1  
-12502101;Valley_Lower layer Yasha Ape&#39;s genus Bare hand Material 1 Morning -- 渓谷_下層　夜叉猿の眷属　素手 素材1 朝;-1  
-12502111;Valley_Lower layer Yasha Ape&#39;s genus Bare hand Material 1 Noon -- 渓谷_下層　夜叉猿の眷属　素手 素材1 昼;-1  
-12502121;Valley_Lower layer Yasha Ape&#39;s genus Bare hand Material 1 Evening -- 渓谷_下層　夜叉猿の眷属　素手 素材1 夕;-1  
-12502131;Valley_Lower layer Yasha Ape&#39;s genus Bare hand Material 1 Night -- 渓谷_下層　夜叉猿の眷属　素手 素材1 夜;-1  
-12502141;Valley_Lower layer Yasha Ape&#39;s genus Bare hand Material 1 Kaneyoi -- 渓谷_下層　夜叉猿の眷属　素手 素材1 鐘宵;-1  
-12502200;Valley_Lower Yasha Ape Sword Consumption 1 Default -- 渓谷_下層　夜叉猿の眷属　刀 消費1 デフォルト;-1  
-12502201;Valley_Lower layer Yasha Ape&#39;s sword Material 1 Morning -- 渓谷_下層　夜叉猿の眷属　刀 素材1 朝;-1  
-12502211;Valley_Lower layer Yasha Ape&#39;s sword Material 1 Noon -- 渓谷_下層　夜叉猿の眷属　刀 素材1 昼;-1  
-12502221;Valley_Lower layer Yasha Ape&#39;s sword Material 1 Evening -- 渓谷_下層　夜叉猿の眷属　刀 素材1 夕;-1  
-12502231;Valley_Lower layer Yasha Ape&#39;s sword Material 1 Night -- 渓谷_下層　夜叉猿の眷属　刀 素材1 夜;-1  
-12502241;Valley_Lower layer Yasha Ape&#39;s sword Material 1 Kaneyoi -- 渓谷_下層　夜叉猿の眷属　刀 素材1 鐘宵;-1  
-12502300;Valley_Lower Yasha Ape Matchlock Consumption 1 Default -- 渓谷_下層　夜叉猿の眷属　火縄銃 消費1 デフォルト;-1  
-12502301;Valley_Lower Yasha Ape Matchlock Material 1 Morning -- 渓谷_下層　夜叉猿の眷属　火縄銃 素材1 朝;-1  
-12502311;Valley_Lower Yasha Ape Matchlock Material 1 Noon -- 渓谷_下層　夜叉猿の眷属　火縄銃 素材1 昼;-1  
-12502321;Valley_Lower Yasha Ape Matchlock Material 1 Evening -- 渓谷_下層　夜叉猿の眷属　火縄銃 素材1 夕;-1  
-12502331;Valley_Lower Yasha Ape Matchlock Material 1 Night -- 渓谷_下層　夜叉猿の眷属　火縄銃 素材1 夜;-1  
-12502341;Valley_Lower Yasha Ape Matchlock Material 1 Bell Evening -- 渓谷_下層　夜叉猿の眷属　火縄銃 素材1 鐘宵;-1  
-12503000;Temple Yasha Ape&#39;s genus Demon Monkey Consumption 1 Default -- 寺　夜叉猿の眷属　鬼猿 消費1 デフォルト;-1  
-12503100;Temple Yasha Ape&#39;s genus Bare hand consumption 1 Default -- 寺　夜叉猿の眷属　素手 消費1 デフォルト;-1  
 12504000;Honjo_Tokugawa Yasha Monkey Family Event -- 本城_徳川　夜叉猿の眷属　イベント;51110986  
-12505000;Honjo Yasha Ape&#39;s genus Bare hand consumption 1 Default -- 本城　夜叉猿の眷属　素手 消費1 デフォルト;-1  
-12506000;Invasion of Honjo Tokugawa Yasha Ape&#39;s genus Bare hand consumption 1 Default -- 本城徳川襲来　夜叉猿の眷属　素手 消費1 デフォルト;-1  
-12506100;Invasion of Honjo Tokugawa Yasha Ape&#39;s sword consumption 1 Default -- 本城徳川襲来　夜叉猿の眷属　刀 消費1 デフォルト;-1  
-12506200;Honjo Tokugawa Invasion Yasha Ape Matchlock Consumption 1 Default -- 本城徳川襲来　夜叉猿の眷属　火縄銃 消費1 デフォルト;-1  
-12506300;Honjo Tokugawa Invasion Yasha Ape&#39;s Dual Wield Consumption 1 Default -- 本城徳川襲来　夜叉猿の眷属　二刀 消費1 デフォルト;-1  
-12506301;Honjo Tokugawa Invasion Yasha Ape&#39;s Dual Wield Material 1 Morning -- 本城徳川襲来　夜叉猿の眷属　二刀 素材1 朝;-1  
-12506311;Honjo Tokugawa Invasion Yasha Ape&#39;s Dual Wield Material 1 Noon -- 本城徳川襲来　夜叉猿の眷属　二刀 素材1 昼;-1  
-12506321;Honjo Tokugawa Invasion Yasha Ape&#39;s Dual Wield Material 1 Evening -- 本城徳川襲来　夜叉猿の眷属　二刀 素材1 夕;-1  
-12506331;Honjo Tokugawa Invasion Yasha Ape&#39;s Dual Wield Material 1 Night -- 本城徳川襲来　夜叉猿の眷属　二刀 素材1 夜;-1  
-12506341;Honjo Tokugawa Invasion Yasha Ape&#39;s Dual Wield Material 1 Bell Evening -- 本城徳川襲来　夜叉猿の眷属　二刀 素材1 鐘宵;-1  
-12507000;Sick Village Yasha Ape&#39;s genus Bare hand consumption 1 Default -- 病み村　夜叉猿の眷属　素手 消費1 デフォルト;-1  
-12507100;Sick Village Yasha Ape&#39;s Sword Consumption 1 Default -- 病み村　夜叉猿の眷属　刀 消費1 デフォルト;-1  
-12507200;Sick Village Yasha Ape Matchlock Consumption 1 Default -- 病み村　夜叉猿の眷属　火縄銃 消費1 デフォルト;-1  
-13000000;Submerged City Innsmouth Strong Consumption 1 Default -- 水没都　インスマウス　強 消費1 デフォルト;-1  
-13000001;Submerged City Innsmouth Strong Material 1 Night -- 水没都　インスマウス　強 素材1 夜;-1  
-13000041;Submerged City Innsmouth Strong Material 1 Bell Evening -- 水没都　インスマウス　強 素材1 鐘宵;-1  
-13000100;Submerged City Innsmouth Weak Consumption 1 Default -- 水没都　インスマウス　弱 消費1 デフォルト;-1  
-13000101;Submerged City Innsmouth Weak Material 1 Night -- 水没都　インスマウス　弱 素材1 夜;-1  
-13000141;Submerged City Innsmouth Weak Material 1 Bell Evening -- 水没都　インスマウス　弱 素材1 鐘宵;-1  
 13001000;Sick Village Innsmouth Phantom Monk Event -- 病み村　インスマウス　幻術僧　イベント;51500900  
 13100000;Submerged City Genpei Samurai_Kemari_Thunder Event -- 水没都　源平武者_蹴鞠_雷　イベント;6784  
 13100005;Submerged City Genpei Samurai_Kemari_Thunder Event -- 水没都　源平武者_蹴鞠_雷　イベント;52500905  
 13100100;Submerged City Genpei Warrior_Sword_Thunder Event -- 水没都　源平武者_刀_雷　イベント;52500950  
-13100200;Submerged City Genpei Samurai Sword Consumption 1 Default -- 水没都　源平武者　刀 消費1 デフォルト;-1  
-13100201;Submerged City Genpei Samurai Sword Material 1 Night -- 水没都　源平武者　刀 素材1 夜;-1  
-13100241;Submerged City Genpei Samurai Sword Material 1 Kaneyoi -- 水没都　源平武者　刀 素材1 鐘宵;-1  
-13100300;Submerged City Genpei Samurai Naginata Consumption 1 Default -- 水没都　源平武者　薙刀 消費1 デフォルト;-1  
-13100301;Submerged City Genpei Samurai Naginata Material 1 Night -- 水没都　源平武者　薙刀 素材1 夜;-1  
-13100341;Submerged City Genpei Samurai Naginata Material 1 Bell Evening -- 水没都　源平武者　薙刀 素材1 鐘宵;-1  
-13100400;Submerged City Genpei Warrior Bow Consumption 1 Default -- 水没都　源平武者　弓 消費1 デフォルト;-1  
-13100401;Submerged City Genpei Samurai Bow Material 1 Night -- 水没都　源平武者　弓 素材1 夜;-1  
-13100441;Submerged City Genpei Samurai Bow Material 1 Bell Evening -- 水没都　源平武者　弓 素材1 鐘宵;-1  
-13100500;Submerged City Genpei Warrior Kemari Consumption 1 Default -- 水没都　源平武者　蹴鞠 消費1 デフォルト;-1  
-13100501;Submerged City Genpei Samurai Kemari Material 1 Night -- 水没都　源平武者　蹴鞠 素材1 夜;-1  
-13100541;Submerged City Genpei Samurai Kemari Material 1 Bell Evening -- 水没都　源平武者　蹴鞠 素材1 鐘宵;-1  
-13100600;Submerged City Genpei Samurai Sword (Lightning) Consumption 1 Default -- 水没都　源平武者　刀（雷）　 消費1 デフォルト;-1  
-13100601;Submerged City Genpei Samurai Sword (Lightning) Consumption 2 Default -- 水没都　源平武者　刀（雷）　 消費2 デフォルト;-1  
-13100602;Submerged City Genpei Samurai Sword (Lightning) Material 1 Night -- 水没都　源平武者　刀（雷）　 素材1 夜;-1  
-13100642;Submerged City Genpei Samurai Sword (Lightning) Material 1 Bell Evening -- 水没都　源平武者　刀（雷）　 素材1 鐘宵;-1  
-13100700;Submerged City Genpei Samurai Naginata (Lightning) Consumption 1 Default -- 水没都　源平武者　薙刀（雷） 消費1 デフォルト;-1  
-13100701;Submerged City Genpei Samurai Naginata (Lightning) Consumption 2 Default -- 水没都　源平武者　薙刀（雷） 消費2 デフォルト;-1  
-13100702;Submerged City Genpei Samurai Naginata (Lightning) Material 1 Night -- 水没都　源平武者　薙刀（雷） 素材1 夜;-1  
-13100742;Submerged City Genpei Samurai Naginata (Lightning) Material 1 Bell Evening -- 水没都　源平武者　薙刀（雷） 素材1 鐘宵;-1  
-13100800;Submerged City Genpei Warrior Kemari (Lightning) Consumption 1 Default -- 水没都　源平武者　蹴鞠（雷） 消費1 デフォルト;-1  
-13100801;Submerged City Genpei Samurai Kemari (Lightning) Consumption 2 Default -- 水没都　源平武者　蹴鞠（雷） 消費2 デフォルト;-1  
-13100802;Submerged City Genpei Warrior Kemari (Lightning) Material 1 Night -- 水没都　源平武者　蹴鞠（雷） 素材1 夜;-1  
-13100842;Submerged City Genpei Samurai Kemari (Lightning) Material 1 Bell Evening -- 水没都　源平武者　蹴鞠（雷） 素材1 鐘宵;-1  
-13200000;Treasure carp general purpose -- 宝鯉　汎用;-1  
-13200100;Treasure carp event item -- 宝鯉　イベントアイテム;-1  
 13400000;Honjo Underwater Neckless Event -- 本城　水中首なし　イベント;51110973  
 13400005;Honjo Underwater Neckless Event_Replacement -- 本城　水中首なし　イベント_周回差し替え;51110988  
 13401000;Submerged city underwater headless event -- 水没都　水中首なし　イベント;52500940  
@@ -1529,70 +869,6 @@ RowID;name;eventflag
 13501005;Castle neckless event -- 城下　首なし　イベント;51100955  
 13502000;Valley headless event -- 渓谷　首なし　イベント;51700990  
 13502005;Valley headless event_lap replacement -- 渓谷　首なし　イベント_周回差し替え;51700995  
-13600000;Temple Rappa Proximity Consumption 1 Default -- 寺　らっぱ　近接 消費1 デフォルト;-1  
-13600001;Temple Rappa Proximity Material 1 Morning -- 寺　らっぱ　近接 素材1 朝;-1  
-13600011;Temple Rappa Proximity Material 1 Noon -- 寺　らっぱ　近接 素材1 昼;-1  
-13600021;Temple Rappa Proximity Material 1 Evening -- 寺　らっぱ　近接 素材1 夕;-1  
-13600031;Temple Rappa Proximity Material 1 Night -- 寺　らっぱ　近接 素材1 夜;-1  
-13600041;Temple Rappa Proximity Material 1 Bell Evening -- 寺　らっぱ　近接 素材1 鐘宵;-1  
-13600100;Temple Rappa Blowgun Consumption 1 Default -- 寺　らっぱ　吹き矢 消費1 デフォルト;-1  
-13600101;Temple Rappa Blowgun Material 1 Morning -- 寺　らっぱ　吹き矢 素材1 朝;-1  
-13600111;Temple Rappa Blowgun Material 1 Noon -- 寺　らっぱ　吹き矢 素材1 昼;-1  
-13600121;Temple Rappa Blowgun Material 1 Evening -- 寺　らっぱ　吹き矢 素材1 夕;-1  
-13600131;Temple Rappa Blowgun Material 1 Night -- 寺　らっぱ　吹き矢 素材1 夜;-1  
-13600141;Temple Rappa Blowgun Material 1 Bell Evening -- 寺　らっぱ　吹き矢 素材1 鐘宵;-1  
-13600200;Temple Rappa Poison Blowgun Consumption 1 Default -- 寺　らっぱ　毒吹き矢 消費1 デフォルト;-1  
-13600201;Temple Rappa Poison Blowgun Material 1 Morning -- 寺　らっぱ　毒吹き矢 素材1 朝;-1  
-13600211;Temple Rappa Poison Blowgun Material 1 Noon -- 寺　らっぱ　毒吹き矢 素材1 昼;-1  
-13600221;Temple Rappa Poison Blowgun Material 1 Evening -- 寺　らっぱ　毒吹き矢 素材1 夕;-1  
-13600231;Temple Rappa Poison Blowgun Material 1 Night -- 寺　らっぱ　毒吹き矢 素材1 夜;-1  
-13600241;Temple Rappa Poison Blowgun Material 1 Bell Evening -- 寺　らっぱ　毒吹き矢 素材1 鐘宵;-1  
-13600300;Temple Rappa Kigasa Consumption 1 Default -- 寺　らっぱ　木笠 消費1 デフォルト;-1  
-13600301;Temple Rappa Kikasa Material 1 Morning -- 寺　らっぱ　木笠 素材1 朝;-1  
-13600311;Temple Rappa Kikasa Material 1 Noon -- 寺　らっぱ　木笠 素材1 昼;-1  
-13600321;Temple Rappa Kikasa Material 1 Evening -- 寺　らっぱ　木笠 素材1 夕;-1  
-13600331;Temple Rappa Kikasa Material 1 Night -- 寺　らっぱ　木笠 素材1 夜;-1  
-13600341;Temple Rappa Kigasa Material 1 Bell Evening -- 寺　らっぱ　木笠 素材1 鐘宵;-1  
-13601000;m11 Rappa Proximity Consumption 1 Default -- m11　らっぱ　近接 消費1 デフォルト;-1  
-13601001;m11 Rappa Proximity Material 1 Morning -- m11　らっぱ　近接 素材1 朝;-1  
-13601011;m11 Rappa Proximity Material 1 Noon -- m11　らっぱ　近接 素材1 昼;-1  
-13601021;m11 Rappa Proximity Material 1 Evening -- m11　らっぱ　近接 素材1 夕;-1  
-13601031;m11 Rappa Proximity Material 1 Night -- m11　らっぱ　近接 素材1 夜;-1  
-13601041;m11 Rappa Proximity Material 1 Kaneyoi -- m11　らっぱ　近接 素材1 鐘宵;-1  
-13601100;m11 Rappa Blowgun Consumption 1 Default -- m11　らっぱ　吹き矢 消費1 デフォルト;-1  
-13601101;m11 Rappa Blowgun Material 1 Morning -- m11　らっぱ　吹き矢 素材1 朝;-1  
-13601111;m11 Rappa Blowgun Material 1 Noon -- m11　らっぱ　吹き矢 素材1 昼;-1  
-13601121;m11 Rappa Blowgun Material 1 Evening -- m11　らっぱ　吹き矢 素材1 夕;-1  
-13601131;m11 Rappa Blowgun Material 1 Night -- m11　らっぱ　吹き矢 素材1 夜;-1  
-13601141;m11 Rappa Blowgun Material 1 Bell Evening -- m11　らっぱ　吹き矢 素材1 鐘宵;-1  
-13601200;m11 Rappa Poison Blowgun Consumption 1 Default -- m11　らっぱ　毒吹き矢 消費1 デフォルト;-1  
-13601201;m11 Rappa Poison Blowgun Material 1 Morning -- m11　らっぱ　毒吹き矢 素材1 朝;-1  
-13601211;m11 Rappa Poison Blowgun Material 1 Noon -- m11　らっぱ　毒吹き矢 素材1 昼;-1  
-13601221;m11 Rappa Poison Blowgun Material 1 Evening -- m11　らっぱ　毒吹き矢 素材1 夕;-1  
-13601231;m11 Rappa Poison Blowgun Material 1 Night -- m11　らっぱ　毒吹き矢 素材1 夜;-1  
-13601241;m11 Rappa Poison Blowgun Material 1 Bell Evening -- m11　らっぱ　毒吹き矢 素材1 鐘宵;-1  
-13601300;m11 Rappa Kigasa Consumption 1 Default -- m11　らっぱ　木笠 消費1 デフォルト;-1  
-13601301;m11 Rappa Kikasa Material 1 Morning -- m11　らっぱ　木笠 素材1 朝;-1  
-13601311;m11 Rappa Kikasa Material 1 Noon -- m11　らっぱ　木笠 素材1 昼;-1  
-13601321;m11 Rappa Kikasa Material 1 Evening -- m11　らっぱ　木笠 素材1 夕;-1  
-13601331;m11 Rappa Kikasa Material 1 Night -- m11　らっぱ　木笠 素材1 夜;-1  
-13601341;m11 Rappa Kigasa Material 1 Kaneyoi -- m11　らっぱ　木笠 素材1 鐘宵;-1  
-13602000;When the Ninja Army attacks Tokugawa Rappa Melee Consumption 1 Default -- 忍軍襲来時　徳川らっぱ　近接 消費1 デフォルト;-1  
-13602001;When the Ninja Army attacks Tokugawa Rappa Proximity Material 1 Evening -- 忍軍襲来時　徳川らっぱ　近接 素材1 夕;-1  
-13602031;When the Ninja Army attacks Tokugawa Rappa Proximity Material 1 Night -- 忍軍襲来時　徳川らっぱ　近接 素材1 夜;-1  
-13602041;When the Ninja army invades Tokugawa Rappa Proximity Material 1 Kaneyoi -- 忍軍襲来時　徳川らっぱ　近接 素材1 鐘宵;-1  
-13602100;When the Ninja Army attacks Tokugawa Rappa Blowgun Consumption 1 Default -- 忍軍襲来時　徳川らっぱ　吹き矢 消費1 デフォルト;-1  
-13602101;When the Ninja Army attacks Tokugawa Rappa Blowgun Material 1 Evening -- 忍軍襲来時　徳川らっぱ　吹き矢 素材1 夕;-1  
-13602131;When the Ninja Army Invades Tokugawa Rappa Blowgun Material 1 Night -- 忍軍襲来時　徳川らっぱ　吹き矢 素材1 夜;-1  
-13602141;When the Ninja army invades Tokugawa Rappa Blowgun Material 1 Kaneyoi -- 忍軍襲来時　徳川らっぱ　吹き矢 素材1 鐘宵;-1  
-13603000;When Tokugawa attacks Tokugawa Rappa Proximity consumption 1 Default -- 徳川襲来時　徳川らっぱ　近接 消費1 デフォルト;-1  
-13603001;When Tokugawa attacks Tokugawa Rappa Proximity Material 1 Evening -- 徳川襲来時　徳川らっぱ　近接 素材1 夕;-1  
-13603031;When Tokugawa attacks Tokugawa Rappa Proximity Material 1 Night -- 徳川襲来時　徳川らっぱ　近接 素材1 夜;-1  
-13603041;When Tokugawa attacks Tokugawa Rappa Proximity Material 1 Kaneyoi -- 徳川襲来時　徳川らっぱ　近接 素材1 鐘宵;-1  
-13603100;When Tokugawa attacks Tokugawa Rappa Blowgun Consumption 1 Default -- 徳川襲来時　徳川らっぱ　吹き矢 消費1 デフォルト;-1  
-13603101;When Tokugawa attacks Tokugawa Rappa Blowgun Material 1 Evening -- 徳川襲来時　徳川らっぱ　吹き矢 素材1 夕;-1  
-13603131;When Tokugawa attacks Tokugawa Rappa Blowgun Material 1 Night -- 徳川襲来時　徳川らっぱ　吹き矢 素材1 夜;-1  
-13603141;When Tokugawa attacks Tokugawa Rappa Blowgun Material 1 Bell evening -- 徳川襲来時　徳川らっぱ　吹き矢 素材1 鐘宵;-1  
 13604000;Event in front of the castle tower -- 城下　小天守前　イベント;51100930  
 13605000;Honjo White Rappa Event -- 本城　白らっぱ　イベント;51110974  
 13605100;Honjo Kigasa Rappa Event -- 本城　木笠らっぱ　イベント;51110975  
@@ -1605,123 +881,11 @@ RowID;name;eventflag
 13800005;Submerged city fire cow event -- 水没都　火牛　イベント;52500925  
 14000000;Honjo Kenjutsu (master) event -- 本城　剣客（師範）　イベント;6767  
 14000005;Honjo swordsman (master) lap replacement event -- 本城　剣客（師範）　周回差し替え　イベント;51110977  
-14000100;Honjo Swordsman Normal Consumption 2 Default -- 本城　剣客　通常 消費2 デフォルト;-1  
-14000101;Honjo Swordsman Normal Material 1 Morning -- 本城　剣客　通常 素材1 朝;-1  
-14000111;Honjo Swordsman Normal Material 1 Noon -- 本城　剣客　通常 素材1 昼;-1  
-14000121;Honjo Swordsman Normal Material 1 Evening -- 本城　剣客　通常 素材1 夕;-1  
-14000131;Honjo Swordsman Normal Material 1 Night -- 本城　剣客　通常 素材1 夜;-1  
-14000141;Honjo Swordsman Normal Material 1 Kaneyoi -- 本城　剣客　通常 素材1 鐘宵;-1  
-14000200;Honjo Swordsman Tucked Up Consumption 2 Default -- 本城　剣客　たくし上げ 消費2 デフォルト;-1  
-14000201;Honjo Swordsman Tucked Up Material 1 Morning -- 本城　剣客　たくし上げ 素材1 朝;-1  
-14000211;Honjo Swordsman Tucked Up Material 1 Noon -- 本城　剣客　たくし上げ 素材1 昼;-1  
-14000221;Honjo Swordsman Tucked Up Material 1 Evening -- 本城　剣客　たくし上げ 素材1 夕;-1  
-14000231;Honjo Swordsman Tucked Up Material 1 Night -- 本城　剣客　たくし上げ 素材1 夜;-1  
-14000241;Honjo Swordsman Takurai Material 1 Kaneyoi -- 本城　剣客　たくし上げ 素材1 鐘宵;-1  
 14001000;Honjo Kenjutsu (master) Tokugawa invasion event -- 本城　剣客（師範）　徳川襲来時　イベント;6785  
 14001005;Honjo swordsman (master) lap replacement event at the time of Tokugawa invasion -- 本城　剣客（師範）　周回差し替え　徳川襲来時　イベント;51110978  
-14500000;Honjo Nightjars Proximity Consumption 1 Default -- 本城　夜鷹衆　近接 消費1 デフォルト;-1  
-14500001;Honjo Nightjars Proximity Material 1 Morning -- 本城　夜鷹衆　近接 素材1 朝;-1  
-14500011;Honjo Nightjars Proximity Material 1 Noon -- 本城　夜鷹衆　近接 素材1 昼;-1  
-14500021;Honjo Nightjars Proximity Material 1 Evening -- 本城　夜鷹衆　近接 素材1 夕;-1  
-14500031;Honjo Nightjars Proximity Material 1 Night -- 本城　夜鷹衆　近接 素材1 夜;-1  
-14500041;Honjo Nightjars Proximity Material 1 Kaneyoi -- 本城　夜鷹衆　近接 素材1 鐘宵;-1  
-14500100;Honjo Nightjars Self-destruct consumption 1 Default -- 本城　夜鷹衆　自爆 消費1 デフォルト;-1  
-14500200;Honjo Nightjars Shuriken Consumption 1 Default -- 本城　夜鷹衆　手裏剣 消費1 デフォルト;-1  
-14500201;Honjo Nightjars Shuriken Material 1 Morning -- 本城　夜鷹衆　手裏剣 素材1 朝;-1  
-14500211;Honjo Nightjars Shuriken Material 1 Noon -- 本城　夜鷹衆　手裏剣 素材1 昼;-1  
-14500221;Honjo Nightjars Shuriken Material 1 Evening -- 本城　夜鷹衆　手裏剣 素材1 夕;-1  
-14500231;Honjo Nightjars Shuriken Material 1 Night -- 本城　夜鷹衆　手裏剣 素材1 夜;-1  
-14500241;Honjo Nightjars Shuriken Material 1 Bell Evening -- 本城　夜鷹衆　手裏剣 素材1 鐘宵;-1  
-14500300;Honjo Yataka Shu Black Flame Encha Consumption 1 Default -- 本城　夜鷹衆黒　炎エンチャ 消費1 デフォルト;-1  
-14500301;Honjo Nightjars Black Flame Encha Material 1 Morning -- 本城　夜鷹衆黒　炎エンチャ 素材1 朝;-1  
-14500311;Honjo Nightjars Black Flame Encha Material 1 Noon -- 本城　夜鷹衆黒　炎エンチャ 素材1 昼;-1  
-14500321;Honjo Nightjars Black Flame Encha Material 1 Evening -- 本城　夜鷹衆黒　炎エンチャ 素材1 夕;-1  
-14500331;Honjo Nightjars Black Flame Encha Material 1 Night -- 本城　夜鷹衆黒　炎エンチャ 素材1 夜;-1  
-14500341;Honjo Nightjars Black Flame Encha Material 1 Bell Evening -- 本城　夜鷹衆黒　炎エンチャ 素材1 鐘宵;-1  
-14500400;Honjo Nightjar White Proximity Consumption 1 Default -- 本城　夜鷹衆白　近接 消費1 デフォルト;-1  
-14500401;Honjo Nightjar White Proximity Material 1 Morning -- 本城　夜鷹衆白　近接 素材1 朝;-1  
-14500411;Honjo Nightjar White Proximity Material 1 Noon -- 本城　夜鷹衆白　近接 素材1 昼;-1  
-14500421;Honjo Nightjar White Proximity Material 1 Evening -- 本城　夜鷹衆白　近接 素材1 夕;-1  
-14500431;Honjo Nightjar White Proximity Material 1 Night -- 本城　夜鷹衆白　近接 素材1 夜;-1  
-14500441;Honjo Nightjar White Proximity Material 1 Kaneyoi -- 本城　夜鷹衆白　近接 素材1 鐘宵;-1  
-14500500;Honjo Nightjar White Shuriken Consumption 1 Default -- 本城　夜鷹衆白　手裏剣 消費1 デフォルト;-1  
-14500501;Honjo Nightjar White Shuriken Material 1 Morning -- 本城　夜鷹衆白　手裏剣 素材1 朝;-1  
-14500511;Honjo Nightjar White Shuriken Material 1 Noon -- 本城　夜鷹衆白　手裏剣 素材1 昼;-1  
-14500521;Honjo Nightjar White Shuriken Material 1 Evening -- 本城　夜鷹衆白　手裏剣 素材1 夕;-1  
-14500531;Honjo Nightjar White Shuriken Material 1 Night -- 本城　夜鷹衆白　手裏剣 素材1 夜;-1  
-14500541;Honjo Nightjar White Shuriken Material 1 Bell Evening -- 本城　夜鷹衆白　手裏剣 素材1 鐘宵;-1  
-14501000;Valley Nightjars Proximity Consumption 1 Default -- 渓谷　夜鷹衆　近接 消費1 デフォルト;-1  
-14501001;Valley Nightjars Proximity Material 1 Morning -- 渓谷　夜鷹衆　近接 素材1 朝;-1  
-14501011;Valley Nightjars Proximity Material 1 Noon -- 渓谷　夜鷹衆　近接 素材1 昼;-1  
-14501021;Valley Nightjars Proximity Material 1 Evening -- 渓谷　夜鷹衆　近接 素材1 夕;-1  
-14501031;Valley Nightjars Proximity Material 1 Night -- 渓谷　夜鷹衆　近接 素材1 夜;-1  
-14501041;Valley Nightjars Proximity Material 1 Bell Evening -- 渓谷　夜鷹衆　近接 素材1 鐘宵;-1  
-14501100;Valley Nightjars Shuriken Consumption 1 Default -- 渓谷　夜鷹衆　手裏剣 消費1 デフォルト;-1  
-14501101;Valley Nightjars Shuriken Material 1 Morning -- 渓谷　夜鷹衆　手裏剣 素材1 朝;-1  
-14501111;Valley Nightjars Shuriken Material 1 Noon -- 渓谷　夜鷹衆　手裏剣 素材1 昼;-1  
-14501121;Valley Nightjars Shuriken Material 1 Evening -- 渓谷　夜鷹衆　手裏剣 素材1 夕;-1  
-14501131;Valley Nightjars Shuriken Material 1 Night -- 渓谷　夜鷹衆　手裏剣 素材1 夜;-1  
-14501141;Valley Nightjars Shuriken Material 1 Bell Evening -- 渓谷　夜鷹衆　手裏剣 素材1 鐘宵;-1  
-14501200;Valley Nightjars Black Flame Encha Consumption 1 Default -- 渓谷　夜鷹衆黒　炎エンチャ 消費1 デフォルト;-1  
-14501201;Valley Nightjars Black Flame Encha Material 1 Morning -- 渓谷　夜鷹衆黒　炎エンチャ 素材1 朝;-1  
-14501211;Valley Nightjars Black Flame Encha Material 1 Noon -- 渓谷　夜鷹衆黒　炎エンチャ 素材1 昼;-1  
-14501221;Valley Nightjars Black Flame Encha Material 1 Evening -- 渓谷　夜鷹衆黒　炎エンチャ 素材1 夕;-1  
-14501231;Valley Nightjars Black Flame Encha Material 1 Night -- 渓谷　夜鷹衆黒　炎エンチャ 素材1 夜;-1  
-14501241;Valley Nightjars Black Flame Encha Material 1 Bell Evening -- 渓谷　夜鷹衆黒　炎エンチャ 素材1 鐘宵;-1  
-14502000;Ninja Army Invasion Nightjars Proximity Consumption 1 Default -- 忍軍襲来　夜鷹衆　近接 消費1 デフォルト;-1  
-14502001;Ninja Army Invasion Nightjars Proximity Material 1 Morning -- 忍軍襲来　夜鷹衆　近接 素材1 朝;-1  
-14502011;Ninja Army Invasion Nightjars Proximity Material 1 Noon -- 忍軍襲来　夜鷹衆　近接 素材1 昼;-1  
-14502021;Ninja Army Invasion Nightjars Proximity Material 1 Evening -- 忍軍襲来　夜鷹衆　近接 素材1 夕;-1  
-14502031;Ninja Army Invasion Nightjars Proximity Material 1 Night -- 忍軍襲来　夜鷹衆　近接 素材1 夜;-1  
-14502041;Ninja Army Invasion Nightjars Proximity Material 1 Bell Evening -- 忍軍襲来　夜鷹衆　近接 素材1 鐘宵;-1  
-14502100;Ninja Army Invasion Nightjars Self-destruct Consumption 1 Default -- 忍軍襲来　夜鷹衆　自爆 消費1 デフォルト;-1  
-14502200;Ninja Army Invasion Nightjars Shuriken Consumption 1 Default -- 忍軍襲来　夜鷹衆　手裏剣 消費1 デフォルト;-1  
-14502201;Ninja Army Invasion Nightjars Shuriken Material 1 Morning -- 忍軍襲来　夜鷹衆　手裏剣 素材1 朝;-1  
-14502211;Ninja Army Invasion Nightjars Shuriken Material 1 Noon -- 忍軍襲来　夜鷹衆　手裏剣 素材1 昼;-1  
-14502221;Ninja Army Invasion Nightjars Shuriken Material 1 Evening -- 忍軍襲来　夜鷹衆　手裏剣 素材1 夕;-1  
-14502231;Ninja Army Invasion Nightjars Shuriken Material 1 Night -- 忍軍襲来　夜鷹衆　手裏剣 素材1 夜;-1  
-14502241;Ninja Army Invasion Nightjars Shuriken Material 1 Bell Evening -- 忍軍襲来　夜鷹衆　手裏剣 素材1 鐘宵;-1  
-14502300;Ninja Army Invasion Nightjars Black Flame Encha Consumption 1 Default -- 忍軍襲来　夜鷹衆黒　炎エンチャ 消費1 デフォルト;-1  
-14502301;Ninja Army Invasion Nightjars Black Flame Encha Material 1 Morning -- 忍軍襲来　夜鷹衆黒　炎エンチャ 素材1 朝;-1  
-14502311;Ninja Army Invasion Nightjars Black Flame Encha Material 1 Noon -- 忍軍襲来　夜鷹衆黒　炎エンチャ 素材1 昼;-1  
-14502321;Ninja Army Invasion Nightjars Black Flame Encha Material 1 Evening -- 忍軍襲来　夜鷹衆黒　炎エンチャ 素材1 夕;-1  
-14502331;Ninja Army Invasion Nightjars Black Flame Encha Material 1 Night -- 忍軍襲来　夜鷹衆黒　炎エンチャ 素材1 夜;-1  
-14502341;Ninja Army Invasion Nightjars Black Flame Encha Material 1 Bell Evening -- 忍軍襲来　夜鷹衆黒　炎エンチャ 素材1 鐘宵;-1  
-14503000;Tokugawa Invasion Nightjars Proximity Consumption 1 Default -- 徳川襲来　夜鷹衆　近接 消費1 デフォルト;-1  
-14503001;Tokugawa invasion Nightjars Proximity Material 1 Morning -- 徳川襲来　夜鷹衆　近接 素材1 朝;-1  
-14503011;Tokugawa invasion Nightjars Proximity Material 1 Noon -- 徳川襲来　夜鷹衆　近接 素材1 昼;-1  
-14503021;Tokugawa invasion Nightjars Proximity Material 1 Evening -- 徳川襲来　夜鷹衆　近接 素材1 夕;-1  
-14503031;Tokugawa invasion Nightjars Proximity Material 1 Night -- 徳川襲来　夜鷹衆　近接 素材1 夜;-1  
-14503041;Invasion of Tokugawa Nightjars Proximity Material 1 Kaneyoi -- 徳川襲来　夜鷹衆　近接 素材1 鐘宵;-1  
-14503100;Tokugawa Invasion Nightjars Shuriken Consumption 1 Default -- 徳川襲来　夜鷹衆　手裏剣 消費1 デフォルト;-1  
-14503101;Tokugawa invasion Nightjars Shuriken Material 1 Morning -- 徳川襲来　夜鷹衆　手裏剣 素材1 朝;-1  
-14503111;Tokugawa invasion Nightjars Shuriken Material 1 Noon -- 徳川襲来　夜鷹衆　手裏剣 素材1 昼;-1  
-14503121;Tokugawa invasion Nightjars Shuriken Material 1 Evening -- 徳川襲来　夜鷹衆　手裏剣 素材1 夕;-1  
-14503131;Tokugawa invasion Nightjars Shuriken Material 1 Night -- 徳川襲来　夜鷹衆　手裏剣 素材1 夜;-1  
-14503141;Tokugawa invasion Nightjars Shuriken Material 1 Bell evening -- 徳川襲来　夜鷹衆　手裏剣 素材1 鐘宵;-1  
-14503200;Tokugawa Invasion Nightjars Black Flame Encha Consumption 1 Default -- 徳川襲来　夜鷹衆黒　炎エンチャ 消費1 デフォルト;-1  
-14503201;Tokugawa Invasion Nightjars Black Flame Encha Material 1 Morning -- 徳川襲来　夜鷹衆黒　炎エンチャ 素材1 朝;-1  
-14503211;Invasion of Tokugawa Nightjars Black Flame Encha Material 1 Noon -- 徳川襲来　夜鷹衆黒　炎エンチャ 素材1 昼;-1  
-14503221;Tokugawa Invasion Nightjars Black Flame Encha Material 1 Evening -- 徳川襲来　夜鷹衆黒　炎エンチャ 素材1 夕;-1  
-14503231;Tokugawa Invasion Nightjars Black Flame Encha Material 1 Night -- 徳川襲来　夜鷹衆黒　炎エンチャ 素材1 夜;-1  
-14503241;Tokugawa Invasion Nightjars Black Flame Encha Material 1 Bell Evening -- 徳川襲来　夜鷹衆黒　炎エンチャ 素材1 鐘宵;-1  
-14503300;Tokugawa Invasion Nightjar White Betrayal Proximity Consumption 1 Default -- 徳川襲来　夜鷹衆白　裏切り　近接 消費1 デフォルト;-1  
-14503301;Tokugawa Invasion Nightjar White Betrayal Proximity Material 1 Night -- 徳川襲来　夜鷹衆白　裏切り　近接 素材1 夜;-1  
-14503341;Tokugawa Invasion Nightjar White Betrayal Proximity Material 1 Bell Evening -- 徳川襲来　夜鷹衆白　裏切り　近接 素材1 鐘宵;-1  
-14503400;Tokugawa Invasion Nightjar White Betrayal Shuriken Consumption 1 Default -- 徳川襲来　夜鷹衆白　裏切り　手裏剣 消費1 デフォルト;-1  
-14503401;Tokugawa Invasion Nightjars White Betrayal Shuriken Material 1 Night -- 徳川襲来　夜鷹衆白　裏切り　手裏剣 素材1 夜;-1  
-14503441;Tokugawa Invasion Nightjar White Betrayal Shuriken Material 1 Bell Evening -- 徳川襲来　夜鷹衆白　裏切り　手裏剣 素材1 鐘宵;-1  
 14700000;Honjo_Ninja Army Kokageshu Event_Attic ① -- 本城_忍軍　孤影衆　イベント_屋根裏部屋①;6779  
 14700001;Honjo_Ninja Army Kokageshu Event_Attic ② -- 本城_忍軍　孤影衆　イベント_屋根裏部屋②;51110979  
 14700005;Honjo_Ninja Army Kokageshu Orbital Replacement Event_Attic ① -- 本城_忍軍　孤影衆　周回差し替え　イベント_屋根裏部屋①;51110980  
-14700100;Ninja Army Invasion Solitary People Normal Consumption 1 Default -- 忍軍襲来　孤影衆　通常 消費1 デフォルト;-1  
-14700101;Ninja Army Invasion Lonely People Normal Material 1 Evening -- 忍軍襲来　孤影衆　通常 素材1 夕;-1  
-14700131;Ninja Army Invasion Lonely People Normal Material 1 Night -- 忍軍襲来　孤影衆　通常 素材1 夜;-1  
-14700141;Ninja Army Invasion Solitary People Normal Material 1 Bell Evening -- 忍軍襲来　孤影衆　通常 素材1 鐘宵;-1  
-14700200;Ninja Army Invasion Solitary People Poisonous Hand Consumption 1 Default -- 忍軍襲来　孤影衆　毒手 消費1 デフォルト;-1  
-14700201;Ninja Army Invasion Solitary People Poison Hand Material 1 Evening -- 忍軍襲来　孤影衆　毒手 素材1 夕;-1  
-14700231;Ninja Army Invasion Solitary People Poison Hand Material 1 Night -- 忍軍襲来　孤影衆　毒手 素材1 夜;-1  
-14700241;Ninja Army Invasion Solitary People Poison Hand Material 1 Bell Evening -- 忍軍襲来　孤影衆　毒手 素材1 鐘宵;-1  
 14701000;Honjo_Ninja Army Kokageshu Event_White Snake Shrine ① -- 本城_忍軍　孤影衆　イベント_白蛇神社①;6780  
 14701001;Honjo_Ninja Army Kokageshu Event_White Snake Shrine ② -- 本城_忍軍　孤影衆　イベント_白蛇神社②;51110981  
 14701005;Honjo_Ninja Army Kokageshu Orbital Replacement Event_White Snake Shrine ① -- 本城_忍軍　孤影衆　周回差し替え　イベント_白蛇神社①;51110982  
@@ -1729,193 +893,10 @@ RowID;name;eventflag
 14702001;Hidden Prison Secret Life of the Shadows Event ② -- 隠し牢　密命の孤影衆　イベント②;51112930  
 14702005;Hidden prison Secret life lonely people lap replacement event ① -- 隠し牢　密命の孤影衆　周回差し替え　イベント①;51112931  
 14703000;Samurai residence Kokageshu Mie Tower First time -- 武家屋敷　孤影衆　三重塔 初回;51000940  
-14703010;Samurai residence -- 武家屋敷　孤影衆;-1  
 14703100;Samurai Residence_Truth The Lonely People Dog Master ①A -- 武家屋敷_真相　孤影衆　犬使い①A;6781  
 14703101;Samurai Residence_Truth The Lonely People Dog Master ② -- 武家屋敷_真相　孤影衆　犬使い②;51000961  
 14703105;Samurai Residence_Truth The Lonely People Dog Master ①B -- 武家屋敷_真相　孤影衆　犬使い①B;51000965  
-14703200;Samurai Residence Truth Solitary People Normal Consumption 1 Default -- 武家屋敷真相　孤影衆　通常 消費1 デフォルト;-1  
-14703201;Samurai Residence Truth Lonely People Normal Material 1 Evening -- 武家屋敷真相　孤影衆　通常 素材1 夕;-1  
-14703231;Samurai Residence Truth Lonely People Normal Material 1 Night -- 武家屋敷真相　孤影衆　通常 素材1 夜;-1  
-14703241;Samurai Residence Truth Solitary People Normal Material 1 Kaneyoi -- 武家屋敷真相　孤影衆　通常 素材1 鐘宵;-1  
-14703300;Samurai Residence Truth Lonely People Poisonous Hand Consumption 1 Default -- 武家屋敷真相　孤影衆　毒手 消費1 デフォルト;-1  
-14703301;Samurai Residence Truth Lonely People Poisonous Hand Material 1 Evening -- 武家屋敷真相　孤影衆　毒手 素材1 夕;-1  
-14703331;Samurai Residence Truth Lonely People Poison Hand Material 1 Night -- 武家屋敷真相　孤影衆　毒手 素材1 夜;-1  
-14703341;Samurai Residence Truth Solitary People Poisonous Hand Material 1 Kaneyoi -- 武家屋敷真相　孤影衆　毒手 素材1 鐘宵;-1  
 14704000;Sick Village Lonely People Event -- 病み村　孤影衆　イベント;51500940  
-14704100;Sick Village Lonely Poisonous Hand Consumption 1 Default -- 病み村　孤影衆　毒手 消費1 デフォルト;-1  
-14704101;Sick Village Kokageshu Poison Hand Material 1 Morning -- 病み村　孤影衆　毒手 素材1 朝;-1  
-14704111;Sick Village Kokageshu Poison Hand Material 1 Noon -- 病み村　孤影衆　毒手 素材1 昼;-1  
-14704121;Sick Village Kokageshu Poison Hand Material 1 Evening -- 病み村　孤影衆　毒手 素材1 夕;-1  
-14704131;Sick Village Kokageshu Poison Hand Material 1 Night -- 病み村　孤影衆　毒手 素材1 夜;-1  
-14704141;Sick Village Kokageshu Poison Hand Material 1 Kaneyoi -- 病み村　孤影衆　毒手 素材1 鐘宵;-1  
-14705000;Tokugawa Invasion Solitary People Normal Consumption 1 Default -- 徳川襲来　孤影衆　通常 消費1 デフォルト;-1  
-14705001;Tokugawa Invasion Solitary People Normal Material 1 Evening -- 徳川襲来　孤影衆　通常 素材1 夕;-1  
-14705031;Tokugawa Invasion Solitary People Normal Material 1 Night -- 徳川襲来　孤影衆　通常 素材1 夜;-1  
-14705041;Invasion of Tokugawa Solitary people Normal material 1 Kaneyoi -- 徳川襲来　孤影衆　通常 素材1 鐘宵;-1  
-14705100;Tokugawa Invasion Solitary People Poisonous Hand Consumption 1 Default -- 徳川襲来　孤影衆　毒手 消費1 デフォルト;-1  
-14705101;Tokugawa Invasion Solitary People Poisonous Hand Material 1 Evening -- 徳川襲来　孤影衆　毒手 素材1 夕;-1  
-14705131;Tokugawa Invasion Solitary People Poisonous Hand Material 1 Night -- 徳川襲来　孤影衆　毒手 素材1 夜;-1  
-14705141;Tokugawa Invasion Solitary People Poisonous Hand Material 1 Kaneyoi -- 徳川襲来　孤影衆　毒手 素材1 鐘宵;-1  
-15000000;Sick Village Villager Zombie General Purpose Consumption 1 Default -- 病み村　村人ゾンビ　汎用 消費1 デフォルト;-1  
-15000001;Sick Village Villager Zombie General Purpose Material 1 Morning -- 病み村　村人ゾンビ　汎用 素材1 朝;-1  
-15000011;Sick Village Villager Zombie General Purpose Material 1 Noon -- 病み村　村人ゾンビ　汎用 素材1 昼;-1  
-15000021;Sick Village Villager Zombie General Purpose Material 1 Evening -- 病み村　村人ゾンビ　汎用 素材1 夕;-1  
-15000031;Sick Village Villager Zombie General Purpose Material 1 Night -- 病み村　村人ゾンビ　汎用 素材1 夜;-1  
-15000041;Sick Village Villager Zombie General-purpose Material 1 Kaneyoi -- 病み村　村人ゾンビ　汎用 素材1 鐘宵;-1  
-15000100;Sick Village Villager Zombie Knife Consumption 1 Default -- 病み村　村人ゾンビ　包丁 消費1 デフォルト;-1  
-15000101;Sick Village Villager Zombie Knife Material 1 Morning -- 病み村　村人ゾンビ　包丁 素材1 朝;-1  
-15000111;Sick Village Villager Zombie Knife Material 1 Noon -- 病み村　村人ゾンビ　包丁 素材1 昼;-1  
-15000121;Sick Village Villager Zombie Knife Material 1 Evening -- 病み村　村人ゾンビ　包丁 素材1 夕;-1  
-15000131;Sick Village Villager Zombie Knife Material 1 Night -- 病み村　村人ゾンビ　包丁 素材1 夜;-1  
-15000141;Sick Village Villager Zombie Knife Material 1 Kaneyoi -- 病み村　村人ゾンビ　包丁 素材1 鐘宵;-1  
-15000200;Sick Village Villager Zombie Mad Dumpling Consumption 1 Default -- 病み村　村人ゾンビ　発狂団子 消費1 デフォルト;-1  
-15000201;Sick Village Villager Zombie Mad Dumpling Material 1 Morning -- 病み村　村人ゾンビ　発狂団子 素材1 朝;-1  
-15000211;Sick Village Villager Zombie Mad Dumpling Material 1 Noon -- 病み村　村人ゾンビ　発狂団子 素材1 昼;-1  
-15000221;Sick Village Villager Zombie Mad Dumpling Material 1 Evening -- 病み村　村人ゾンビ　発狂団子 素材1 夕;-1  
-15000231;Sick Village Villager Zombie Mad Dumpling Material 1 Night -- 病み村　村人ゾンビ　発狂団子 素材1 夜;-1  
-15000241;Sick Village Villager Zombie Mad Dumpling Material 1 Kaneyoi -- 病み村　村人ゾンビ　発狂団子 素材1 鐘宵;-1  
-15200000;Dungeon Prisoner Zombie Bare Hand Consumption 2 Default -- 地下牢　囚人ゾンビ　素手 消費2 デフォルト;-1  
-15500000;Samurai Residence Bandit Sword Consumption 1 Default -- 武家屋敷　野盗　刀 消費1 デフォルト;-1  
-15500001;Samurai residence bandit sword material 1 morning -- 武家屋敷　野盗　刀 素材1 朝;-1  
-15500011;Samurai residence field thief sword material 1 noon -- 武家屋敷　野盗　刀 素材1 昼;-1  
-15500021;Samurai Residence Bandit Sword Material 1 Evening -- 武家屋敷　野盗　刀 素材1 夕;-1  
-15500031;Samurai Residence Bandit Sword Material 1 Night -- 武家屋敷　野盗　刀 素材1 夜;-1  
-15500041;Samurai Residence Bandit Sword Material 1 Kaneyoi -- 武家屋敷　野盗　刀 素材1 鐘宵;-1  
-15500100;Samurai Residence Bandit Ax Consume 1 Default -- 武家屋敷　野盗　斧 消費1 デフォルト;-1  
-15500101;Samurai Residence Bandit Ax Material 1 Morning -- 武家屋敷　野盗　斧 素材1 朝;-1  
-15500111;Samurai Residence Bandit Ax Material 1 Noon -- 武家屋敷　野盗　斧 素材1 昼;-1  
-15500121;Samurai Residence Bandit Ax Material 1 Evening -- 武家屋敷　野盗　斧 素材1 夕;-1  
-15500131;Samurai Residence Bandit Ax Material 1 Night -- 武家屋敷　野盗　斧 素材1 夜;-1  
-15500141;Samurai Residence Bandit Ax Material 1 Bell Evening -- 武家屋敷　野盗　斧 素材1 鐘宵;-1  
-15500200;Samurai Residence Bandit Torch Consumption 1 Default -- 武家屋敷　野盗　松明 消費1 デフォルト;-1  
-15500201;Samurai Residence Bandit Matsuaki Material 1 Morning -- 武家屋敷　野盗　松明 素材1 朝;-1  
-15500211;Samurai Residence Bandit Matsuaki Material 1 Noon -- 武家屋敷　野盗　松明 素材1 昼;-1  
-15500221;Samurai Residence Bandit Torch Material 1 Evening -- 武家屋敷　野盗　松明 素材1 夕;-1  
-15500231;Samurai Residence Bandit Torch Material 1 Night -- 武家屋敷　野盗　松明 素材1 夜;-1  
-15500241;Samurai Residence Bandit Matsuaki Material 1 Bell Evening -- 武家屋敷　野盗　松明 素材1 鐘宵;-1  
-15500300;Samurai Residence Bandit Shield Consumption 1 Default -- 武家屋敷　野盗　盾 消費1 デフォルト;-1  
-15500301;Samurai Residence Bandit Shield Material 1 Morning -- 武家屋敷　野盗　盾 素材1 朝;-1  
-15500311;Samurai Residence Bandit Shield Material 1 Noon -- 武家屋敷　野盗　盾 素材1 昼;-1  
-15500321;Samurai Residence Bandit Shield Material 1 Evening -- 武家屋敷　野盗　盾 素材1 夕;-1  
-15500331;Samurai Residence Bandit Shield Material 1 Night -- 武家屋敷　野盗　盾 素材1 夜;-1  
-15500341;Samurai Residence Bandit Shield Material 1 Bell Evening -- 武家屋敷　野盗　盾 素材1 鐘宵;-1  
-15500400;Samurai Residence Bandit Fire Bow Consumption 1 Default -- 武家屋敷　野盗　火弓 消費1 デフォルト;-1  
-15500401;Samurai Residence Bandit Fire Bow Material 1 Morning -- 武家屋敷　野盗　火弓 素材1 朝;-1  
-15500411;Samurai Residence Bandit Fire Bow Material 1 Noon -- 武家屋敷　野盗　火弓 素材1 昼;-1  
-15500421;Samurai Residence Bandit Fire Bow Material 1 Evening -- 武家屋敷　野盗　火弓 素材1 夕;-1  
-15500431;Samurai Residence Bandit Fire Bow Material 1 Night -- 武家屋敷　野盗　火弓 素材1 夜;-1  
-15500441;Samurai Residence Bandit Fire Bow Material 1 Bell Evening -- 武家屋敷　野盗　火弓 素材1 鐘宵;-1  
-15500500;Samurai Residence Bandit Heavy Equipment Consumption 1 Default -- 武家屋敷　野盗　重装 消費1 デフォルト;-1  
-15500501;Samurai residence bandit heavy equipment material 1 morning -- 武家屋敷　野盗　重装 素材1 朝;-1  
-15500511;Samurai residence bandit heavy equipment material 1 noon -- 武家屋敷　野盗　重装 素材1 昼;-1  
-15500521;Samurai residence bandit heavy equipment material 1 evening -- 武家屋敷　野盗　重装 素材1 夕;-1  
-15500531;Samurai Residence Bandit Heavy Material 1 Night -- 武家屋敷　野盗　重装 素材1 夜;-1  
-15500541;Samurai Residence Bandit Heavy Equipment Material 1 Kaneyoi -- 武家屋敷　野盗　重装 素材1 鐘宵;-1  
-15501000;Samurai Residence Truth Field Thief Sword Consumption 1 Default -- 武家屋敷真相　野盗　刀 消費1 デフォルト;-1  
-15501001;Samurai Residence Truth Field Thief Sword Material 1 Morning -- 武家屋敷真相　野盗　刀 素材1 朝;-1  
-15501011;Samurai residence truth field thief sword material 1 noon -- 武家屋敷真相　野盗　刀 素材1 昼;-1  
-15501021;Samurai Residence Truth Field Thief Sword Material 1 Evening -- 武家屋敷真相　野盗　刀 素材1 夕;-1  
-15501031;Samurai Residence Truth Field Thief Sword Material 1 Night -- 武家屋敷真相　野盗　刀 素材1 夜;-1  
-15501041;Samurai Residence Truth Wild Thief Sword Material 1 Kaneyoi -- 武家屋敷真相　野盗　刀 素材1 鐘宵;-1  
-15501100;Samurai Residence Truth Bandit Ax Consumption 1 Default -- 武家屋敷真相　野盗　斧 消費1 デフォルト;-1  
-15501101;Samurai Residence Truth Bandit Ax Material 1 Morning -- 武家屋敷真相　野盗　斧 素材1 朝;-1  
-15501111;Samurai Residence Truth Bandit Ax Material 1 Noon -- 武家屋敷真相　野盗　斧 素材1 昼;-1  
-15501121;Samurai Residence Truth Bandit Ax Material 1 Evening -- 武家屋敷真相　野盗　斧 素材1 夕;-1  
-15501131;Samurai Residence Truth Bandit Ax Material 1 Night -- 武家屋敷真相　野盗　斧 素材1 夜;-1  
-15501141;Samurai Residence Truth Bandit Ax Material 1 Bell Evening -- 武家屋敷真相　野盗　斧 素材1 鐘宵;-1  
-15501200;Samurai Residence Truth No Thief Matsuaki Consumption 1 Default -- 武家屋敷真相　野盗　松明 消費1 デフォルト;-1  
-15501201;Samurai Residence Truth Bandit Torch Material 1 Morning -- 武家屋敷真相　野盗　松明 素材1 朝;-1  
-15501211;Samurai Residence Truth No Thief Matsuaki Material 1 Noon -- 武家屋敷真相　野盗　松明 素材1 昼;-1  
-15501221;Samurai Residence Truth No Thief Torch Material 1 Evening -- 武家屋敷真相　野盗　松明 素材1 夕;-1  
-15501231;Samurai Residence Truth No Thief Torch Material 1 Night -- 武家屋敷真相　野盗　松明 素材1 夜;-1  
-15501241;Samurai Residence Truth No Thief Torch Material 1 Kaneyoi -- 武家屋敷真相　野盗　松明 素材1 鐘宵;-1  
-15501300;Samurai Residence Truth Wild Thief Shield Consumption 1 Default -- 武家屋敷真相　野盗　盾 消費1 デフォルト;-1  
-15501301;Samurai Residence Truth Wild Thief Shield Material 1 Morning -- 武家屋敷真相　野盗　盾 素材1 朝;-1  
-15501311;Samurai Residence Truth Wild Thief Shield Material 1 Noon -- 武家屋敷真相　野盗　盾 素材1 昼;-1  
-15501321;Samurai Residence Truth Wild Thief Shield Material 1 Evening -- 武家屋敷真相　野盗　盾 素材1 夕;-1  
-15501331;Samurai Residence Truth Wild Thief Shield Material 1 Night -- 武家屋敷真相　野盗　盾 素材1 夜;-1  
-15501341;Samurai Residence Truth Wild Thief Shield Material 1 Bell Evening -- 武家屋敷真相　野盗　盾 素材1 鐘宵;-1  
-15501400;Samurai Residence Truth Field Thief Fire Bow Consumption 1 Default -- 武家屋敷真相　野盗　火弓 消費1 デフォルト;-1  
-15501401;Samurai Residence Truth Field Thief Fire Bow Material 1 Morning -- 武家屋敷真相　野盗　火弓 素材1 朝;-1  
-15501411;Samurai Residence Truth Field Thief Fire Bow Material 1 Noon -- 武家屋敷真相　野盗　火弓 素材1 昼;-1  
-15501421;Samurai Residence Truth Field Thief Fire Bow Material 1 Evening -- 武家屋敷真相　野盗　火弓 素材1 夕;-1  
-15501431;Samurai Residence Truth Field Thief Fire Bow Material 1 Night -- 武家屋敷真相　野盗　火弓 素材1 夜;-1  
-15501441;Samurai Residence Truth Field Thief Fire Bow Material 1 Bell Evening -- 武家屋敷真相　野盗　火弓 素材1 鐘宵;-1  
-15501500;Samurai Residence Truth Bandit Heavy Equipment Consumption 1 Default -- 武家屋敷真相　野盗　重装 消費1 デフォルト;-1  
-15501501;Samurai residence truth field thief heavy equipment material 1 morning -- 武家屋敷真相　野盗　重装 素材1 朝;-1  
-15501511;Samurai residence truth field thief heavy equipment material 1 noon -- 武家屋敷真相　野盗　重装 素材1 昼;-1  
-15501521;Samurai Residence Truth Bandit Heavy Equipment Material 1 Evening -- 武家屋敷真相　野盗　重装 素材1 夕;-1  
-15501531;Samurai Residence Truth Bandit Heavy Equipment Material 1 Night -- 武家屋敷真相　野盗　重装 素材1 夜;-1  
-15501541;Samurai Residence Truth Bandit Heavy Equipment Material 1 Kaneyoi -- 武家屋敷真相　野盗　重装 素材1 鐘宵;-1  
-15501600;Samurai Residence Truth Field Thief Poison Bow Consumption 1 Default -- 武家屋敷真相　野盗　毒弓 消費1 デフォルト;-1  
-15501601;Samurai Residence Truth Wild Thief Poison Bow Material 1 Morning -- 武家屋敷真相　野盗　毒弓 素材1 朝;-1  
-15501611;Samurai Residence Truth Wild Thief Poison Bow Material 1 Noon -- 武家屋敷真相　野盗　毒弓 素材1 昼;-1  
-15501621;Samurai Residence Truth Wild Thief Poison Bow Material 1 Evening -- 武家屋敷真相　野盗　毒弓 素材1 夕;-1  
-15501631;Samurai Residence Truth Wild Thief Poison Bow Material 1 Night -- 武家屋敷真相　野盗　毒弓 素材1 夜;-1  
-15501641;Samurai Residence Truth Wild Thief Poison Bow Material 1 Bell Evening -- 武家屋敷真相　野盗　毒弓 素材1 鐘宵;-1  
-15502000;Temple Bandit Sword Consumption 1 Default -- 寺　野盗　刀 消費1 デフォルト;-1  
-15502001;Temple bandit sword material 1 morning -- 寺　野盗　刀 素材1 朝;-1  
-15502011;Temple bandit sword material 1 noon -- 寺　野盗　刀 素材1 昼;-1  
-15502021;Temple Bandit Sword Material 1 Evening -- 寺　野盗　刀 素材1 夕;-1  
-15502031;Temple Bandit Sword Material 1 Night -- 寺　野盗　刀 素材1 夜;-1  
-15502041;Temple field thief sword material 1 bell evening -- 寺　野盗　刀 素材1 鐘宵;-1  
-15502100;Temple Bandit Ax Consume 1 Default -- 寺　野盗　斧 消費1 デフォルト;-1  
-15502101;Temple Bandit Ax Material 1 Morning -- 寺　野盗　斧 素材1 朝;-1  
-15502111;Temple Bandit Ax Material 1 Noon -- 寺　野盗　斧 素材1 昼;-1  
-15502121;Temple Bandit Ax Material 1 Evening -- 寺　野盗　斧 素材1 夕;-1  
-15502131;Temple Bandit Ax Material 1 Night -- 寺　野盗　斧 素材1 夜;-1  
-15502141;Temple Bandit Ax Material 1 Bell Evening -- 寺　野盗　斧 素材1 鐘宵;-1  
-15502200;Temple Bandit Torch Consumption 1 Default -- 寺　野盗　松明 消費1 デフォルト;-1  
-15502201;Temple Bandit Torch Material 1 Morning -- 寺　野盗　松明 素材1 朝;-1  
-15502211;Temple Bandit Torch Material 1 Noon -- 寺　野盗　松明 素材1 昼;-1  
-15502221;Temple Bandit Torch Material 1 Evening -- 寺　野盗　松明 素材1 夕;-1  
-15502231;Temple Bandit Torch Material 1 Night -- 寺　野盗　松明 素材1 夜;-1  
-15502241;Temple Bandit Torch Material 1 Bell Evening -- 寺　野盗　松明 素材1 鐘宵;-1  
-15502300;Temple Bandit Shield Consumption 1 Default -- 寺　野盗　盾 消費1 デフォルト;-1  
-15502301;Temple Bandit Shield Material 1 Morning -- 寺　野盗　盾 素材1 朝;-1  
-15502311;Temple Bandit Shield Material 1 Noon -- 寺　野盗　盾 素材1 昼;-1  
-15502321;Temple Bandit Shield Material 1 Evening -- 寺　野盗　盾 素材1 夕;-1  
-15502331;Temple Bandit Shield Material 1 Night -- 寺　野盗　盾 素材1 夜;-1  
-15502341;Temple Bandit Shield Material 1 Bell Evening -- 寺　野盗　盾 素材1 鐘宵;-1  
-15502400;Temple Bandit Fire Bow Consumption 1 Default -- 寺　野盗　火弓 消費1 デフォルト;-1  
-15502401;Temple Bandit Fire Bow Material 1 Morning -- 寺　野盗　火弓 素材1 朝;-1  
-15502411;Temple Bandit Fire Bow Material 1 Noon -- 寺　野盗　火弓 素材1 昼;-1  
-15502421;Temple Bandit Fire Bow Material 1 Evening -- 寺　野盗　火弓 素材1 夕;-1  
-15502431;Temple Bandit Fire Bow Material 1 Night -- 寺　野盗　火弓 素材1 夜;-1  
-15502441;Temple Bandit Fire Bow Material 1 Bell Evening -- 寺　野盗　火弓 素材1 鐘宵;-1  
-15502500;Temple Bandit Heavy Equipment Consumption 1 Default -- 寺　野盗　重装 消費1 デフォルト;-1  
-15502501;Temple Bandit Heavy Material 1 Morning -- 寺　野盗　重装 素材1 朝;-1  
-15502511;Temple Bandit Heavy Equipment Material 1 Noon -- 寺　野盗　重装 素材1 昼;-1  
-15502521;Temple Bandit Heavy Equipment Material 1 Evening -- 寺　野盗　重装 素材1 夕;-1  
-15502531;Temple Bandit Heavy Material 1 Night -- 寺　野盗　重装 素材1 夜;-1  
-15502541;Temple Bandit Heavy Equipment Material 1 Bell Evening -- 寺　野盗　重装 素材1 鐘宵;-1  
-15502600;Temple Bandit Poison Bow Consumption 1 Default -- 寺　野盗　毒弓 消費1 デフォルト;-1  
-15502601;Temple Bandit Poison Bow Material 1 Morning -- 寺　野盗　毒弓 素材1 朝;-1  
-15502611;Temple Bandit Poison Bow Material 1 Noon -- 寺　野盗　毒弓 素材1 昼;-1  
-15502621;Temple Bandit Poison Bow Material 1 Evening -- 寺　野盗　毒弓 素材1 夕;-1  
-15502631;Temple Bandit Poison Bow Material 1 Night -- 寺　野盗　毒弓 素材1 夜;-1  
-15502641;Temple Bandit Poison Bow Material 1 Bell Evening -- 寺　野盗　毒弓 素材1 鐘宵;-1  
-17000000;Ninja Army Invasion Tokugawa Samurai Tanto Consumption 1 Default -- 忍軍襲来　徳川侍　短刀 消費1 デフォルト;-1  
-17000001;Ninja Army Invasion Tokugawa Samurai Tanto Material 1 Evening -- 忍軍襲来　徳川侍　短刀 素材1 夕;-1  
-17000031;Ninja Army Invasion Tokugawa Samurai Tanto Material 1 Night -- 忍軍襲来　徳川侍　短刀 素材1 夜;-1  
-17000041;Ninja Army Invasion Tokugawa Samurai Tanto Material 1 Bell Evening -- 忍軍襲来　徳川侍　短刀 素材1 鐘宵;-1  
-17001000;Tokugawa Invasion Tokugawa Samurai Shigeji Sword Consumption 1 Default -- 徳川襲来　徳川侍　重二刀 消費1 デフォルト;-1  
-17001001;Tokugawa Invasion Tokugawa Samurai Shigeji Sword Material 1 Night -- 徳川襲来　徳川侍　重二刀 素材1 夜;-1  
-17001041;Tokugawa Invasion Tokugawa Samurai Shigeji Sword Material 1 Bell Evening -- 徳川襲来　徳川侍　重二刀 素材1 鐘宵;-1  
-17001100;Tokugawa Invasion Tokugawa Samurai Light Two Sword Consumption 1 Default -- 徳川襲来　徳川侍　軽二刀 消費1 デフォルト;-1  
-17001101;Tokugawa Invasion Tokugawa Samurai Light Two Sword Material 1 Night -- 徳川襲来　徳川侍　軽二刀 素材1 夜;-1  
-17001141;Tokugawa Invasion Tokugawa Samurai Light Two Sword Material 1 Bell Evening -- 徳川襲来　徳川侍　軽二刀 素材1 鐘宵;-1  
-17001200;Tokugawa Invasion Tokugawa Samurai Short Two Sword Consumption 1 Default -- 徳川襲来　徳川侍　短二刀 消費1 デフォルト;-1  
-17001201;Tokugawa Invasion Tokugawa Samurai Short Two Sword Material 1 Night -- 徳川襲来　徳川侍　短二刀 素材1 夜;-1  
-17001241;Tokugawa Invasion Tokugawa Samurai Short Two Sword Material 1 Bell Evening -- 徳川襲来　徳川侍　短二刀 素材1 鐘宵;-1  
-17001300;Tokugawa Invasion Tokugawa Samurai Flamethrower Consumption 1 Default -- 徳川襲来　徳川侍　火炎放射 消費1 デフォルト;-1  
-17001301;Tokugawa Invasion Tokugawa Samurai Flame Radiation Material 1 Night -- 徳川襲来　徳川侍　火炎放射 素材1 夜;-1  
-17001341;Tokugawa Invasion Tokugawa Samurai Flame Radiation Material 1 Bell Evening -- 徳川襲来　徳川侍　火炎放射 素材1 鐘宵;-1  
-17001400;Tokugawa Invasion Tokugawa Samurai Incendiary Gun Consumption 1 Default -- 徳川襲来　徳川侍　焼夷銃 消費1 デフォルト;-1  
-17001401;Tokugawa Invasion Tokugawa Samurai Incendiary Gun Material 1 Night -- 徳川襲来　徳川侍　焼夷銃 素材1 夜;-1  
-17001441;Tokugawa Invasion Tokugawa Samurai Incendiary Gun Material 1 Bell Evening -- 徳川襲来　徳川侍　焼夷銃 素材1 鐘宵;-1  
-20000000;Revenge Spirit_Miscellaneous Fish -- 復讐霊_雑魚;-1  
-20000100;Revenge Spirit_Strong Fish -- 復讐霊_強雑魚;-1  
 50100000;Valley snake -- 渓谷　大蛇;51700940  
 50200000;Honjo White Slave Event ① -- 本城　白人奴隷　イベント①;6778  
 50200001;Honjo White Slave Event ② -- 本城　白人奴隷　イベント②;6712  
@@ -1928,3 +909,4 @@ RowID;name;eventflag
 70000000;Sick village female player -- 病み村　女奏者;6777  
 70000001;Sick village female player -- 病み村　女奏者;6714  
 70000005;Sick village female player -- 病み村　女奏者;51500925  
+
