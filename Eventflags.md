@@ -9,6 +9,7 @@ By far the most flags can be found by looking at the game's parameters. This is 
 If the flag you want can't be found via yapped, you can use a DLL injection tool (cheat engine has this functionality) and inject a DLL that I wrote. This DLL will detect what game is running (currently supports DS2 scholar/DS3/ER) and finds the SetEventFlag function. It will then log the EventFlagId before letting the game toggle the flag. 
 
 ## Cheat engine example
+Download soulinjectee from this specific release: https://github.com/FrankvdStam/SoulSplitter/releases/tag/1.0.26  
 After attaching to the game, go to memory view, open tools and click "inject dll"  
 ![image](https://user-images.githubusercontent.com/37239092/172950011-0b283d03-8d94-441f-9d48-33c580638bb1.png)
 
