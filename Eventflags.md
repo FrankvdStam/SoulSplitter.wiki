@@ -6,10 +6,10 @@ By far the most flags are not useful in the context of autosplitter. They are us
 By far the most flags can be found by looking at the game's parameters. This is how I find the item pickups, bosses and bonfires for most games. There are multiple tools that can be used to look at the game's parameters. I can recommend [Yapped](https://github.com/vawser/Yapped-Rune-Bear) for this, which may require unpacking the games files with [UXM](https://github.com/JKAnderson/UXM/).
 
 ## Soulinjectee
-If the flag you want can't be found via yapped, you can use a DLL injection tool (cheat engine has this functionality) and inject a DLL that I wrote. This DLL will detect what game is running (currently supports DS2 scholar/DS3/ER) and finds the SetEventFlag function. It will then log the EventFlagId before letting the game toggle the flag. 
+If the flag you want can't be found via yapped, you can use a DLL injection tool (cheat engine has this functionality) and inject a DLL that I wrote. This DLL will detect what game is running (currently supports DS2 scholar/DS3/Sekiro/ER) and finds the SetEventFlag function. It will then log the EventFlagId before letting the game toggle the flag. 
 
 ## Cheat engine example
-Download soulinjectee from this specific release: https://github.com/FrankvdStam/SoulSplitter/releases/tag/1.0.26  
+Download soulinjectee from this specific release: https://github.com/FrankvdStam/SoulSplitter/releases/tag/1.0.30
 After attaching to the game, go to memory view, open tools and click "inject dll"  
 ![image](https://user-images.githubusercontent.com/37239092/172950011-0b283d03-8d94-441f-9d48-33c580638bb1.png)
 
