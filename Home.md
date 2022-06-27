@@ -4,3 +4,11 @@ Welcome to the SoulSplitter wiki!
 * [Elden Ring](https://github.com/FrankvdStam/SoulSplitter/wiki/Elden-Ring)
 * [troubleshooting](https://github.com/FrankvdStam/SoulSplitter/wiki/troubleshooting)
 
+# Event flags
+* [general information and logging of event flags](https://github.com/FrankvdStam/SoulSplitter/wiki/Eventflags)
+* Item pickup flags:
+    * [Dark souls 3](https://github.com/FrankvdStam/SoulSplitter/wiki/Dark-Souls-3-Item-pickup-flags)
+    * [Sekiro](https://github.com/FrankvdStam/SoulSplitter/wiki/Sekiro-item-pickup-flags)
+    * [Elden Ring](https://github.com/FrankvdStam/SoulSplitter/wiki/elden-ring-item-pickup-flags)
+* Misc flags:
+    * [Elden Ring](https://github.com/FrankvdStam/SoulSplitter/wiki/elden-ring-misc-flags)
