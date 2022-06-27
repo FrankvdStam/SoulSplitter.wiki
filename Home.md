@@ -6,7 +6,7 @@ Welcome to the SoulSplitter wiki!
 * [troubleshooting](https://github.com/FrankvdStam/SoulSplitter/wiki/troubleshooting)
 
 # Event flags
-* [general information and logging of event flags](https://github.com/FrankvdStam/SoulSplitter/wiki/Eventflags)
+* [general information about event flags and how to log them while playing](https://github.com/FrankvdStam/SoulSplitter/wiki/Eventflags)
 * Item pickup flags:
     * [Dark Souls 3](https://github.com/FrankvdStam/SoulSplitter/wiki/Dark-Souls-3-Item-pickup-flags)
     * [Sekiro](https://github.com/FrankvdStam/SoulSplitter/wiki/Sekiro-item-pickup-flags)
