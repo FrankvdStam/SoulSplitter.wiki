@@ -14,3 +14,4 @@ Welcome to the SoulSplitter wiki!
 * Misc flags:
     * [Dark Souls 3](https://github.com/FrankvdStam/SoulSplitter/wiki/dark-souls-3-misc-flags)
     * [Elden Ring](https://github.com/FrankvdStam/SoulSplitter/wiki/elden-ring-misc-flags)
+    * [Dark Souls 2](https://github.com/FrankvdStam/SoulSplitter/wiki/Dark-Souls-2-misc-flags)
