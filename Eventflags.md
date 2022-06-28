@@ -1,7 +1,7 @@
 ## Event flags
 The souls games associate a number with certain in-game events. An in-game event can be anything, from unlocking a bonfire or killing a boss, each item in the world has a flag associated with it. The state of each flag is also stored in the save file.
 
-By far the most flags are not useful in the context of autosplitter. They are used internally in the game to signal technical information from different parts of the game's scripting and coding to make everything work. They might be used to signal the player dying, or be requesting timers to start, etc. So the trick is to find flags that are useful for autosplitting.
+By far the most flags are not useful in the context of autosplitting. They are used internally in the game to signal technical information from different parts of the game's scripting and coding to make everything work. They might be used to signal the player dying, or be requesting timers to start, etc. So the trick is to find flags that are useful for autosplitting.
 
 By far the most flags can be found by looking at the game's parameters. This is how I find the item pickups, bosses and bonfires for most games. There are multiple tools that can be used to look at the game's parameters. I can recommend [Yapped](https://github.com/vawser/Yapped-Rune-Bear) for this, which may require unpacking the games files with [UXM](https://github.com/JKAnderson/UXM/).
 
