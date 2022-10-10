@@ -29,10 +29,10 @@ There are 2 locations where IGT lives: one is in the savefile, the other is in m
 
 A frame is rendered, the delta time between frames is obtained. This delta time is passed to different portions of the game's code to update different systems. One of those systems is increasing IGT. The delta time at 60 FPS is 16.666 milliseconds. The game will then truncate this value to 16 milliseconds, and increase the timer by 16 milliseconds. 0.666 milliseconds of precision is lost. This explains right away why the timer in-game is running slower than the time in the real world. We lose 0.666 milliseconds of time on every single frame.
 
-If we look at delta time for different framerates, we can see right away how different framerates will affect the timer.
-30  FPS - 33.333 -> 0.333 truncated every frame.
-60  FPS - 16.666 -> 0.666 truncated every frame.
-120 FPS -  8.333 -> 0.333 truncated every frame.
+If we look at delta time for different framerates, we can see right away how different framerates will affect the timer.  
+30  FPS - 33.333 -> 0.333 truncated every frame.  
+60  FPS - 16.666 -> 0.666 truncated every frame.  
+120 FPS -  8.333 -> 0.333 truncated every frame.  
 
 You can see that due to the nature of the truncation, the amount of precision lost fluctuates - the lower the decimal portion, the more accurate the timer is. Once you cross from a high decimal value (0.99) back over to a low value (1.01) you can observe the timer from drifting at maximally to drifting minimally.
 
