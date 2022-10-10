@@ -34,7 +34,7 @@ If we look at delta time for different framerates, we can see right away how dif
 60  FPS - 16.666 -> 0.666 truncated every frame.  
 120 FPS -  8.333 -> 0.333 truncated every frame.  
 
-You can see that due to the nature of the truncation, the amount of precision lost fluctuates - the lower the decimal portion, the more accurate the timer is. Once you cross from a high decimal value (0.99) back over to a low value (1.01) you can observe the timer going from drifting at maximally to drifting minimally.
+You can see that due to the nature of the truncation, the amount of precision lost fluctuates - the lower the decimal portion, the more accurate the timer is. Once you cross from a high decimal value (0.99) back over to a low value (1.01) you can observe the timer going from drifting at maximum to drifting minimum.
 
 This is why lag will mess with your time, either positively or negatively - it's very hard to say and complete RNG if the framerates you get during a lagspike will positively or negatively influence the timer. For a speedrun, the most important thing is to have consistent times for each runner, so something has to be done to fix this problem.
 
