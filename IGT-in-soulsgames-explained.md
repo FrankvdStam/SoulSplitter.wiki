@@ -48,21 +48,21 @@ It is technically unfeasible to change the datatype of IGT without having the so
 Next frame, the function is called again and we start executing our own code:
 - Truncate the float again, increase our own allocated float by .666. The value is now 1.333.
 - Check if our float is bigger than 1.0. It is!
-    - Increase IGT by 1.0 - we win back our lost 0.666 of precision from the previous frame.
+    - Increase IGT by 1.0 - we win back our lost 0.666 of precision from the previous frame, and we account for half (0.333) of the lost precision of the current frame.
     - Decrease our float by 1.0, current value is now 0.333
-- Float is truncated to 16, IGT is increased by 16
+- Float is truncated to 16, IGT is increased by 16, lost precision is at 0.333
 
 Next frame
 - Truncate float, increase our own float by .666, value is now 0.999
 - Check if float is bigger than 1.0, it is not
-- Float is truncated to 16, IGT is increased by 16
+- Float is truncated to 16, IGT is increased by 16, lost precision is at 0.999
 
 Next frame,
 - Truncate float, increase our own float by .666, value is now 1.665
 - Check if float is bigger than 1.0, it is!
-    - Increase IGT by 1.0 - we win back lost precision
+    - Increase IGT by 1.0 - we win back lost precision of 1 and a half frame.
     - Decrease our float by 1.0, current value is now 0.665
-- Float is truncated to 16, IGT is increased by 16
+- Float is truncated to 16, IGT is increased by 16, lost precision now at 0.665
 
 You can see now that instead of letting the loss in precision build up by 0.6 every frame, it is correct for whenever possible and can never exceed 1.0 milliseconds. The timer will now run at the same speed, regardless of framerate or lag, for every runner.
 
