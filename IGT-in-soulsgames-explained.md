@@ -1,5 +1,5 @@
 ## Introduction
-I get asked a lot of questions about technical details about the timers in all the soulsgames. In this document I will try to write up (in non-programmer language) how the base timers work in these games and how that base behavior is changed with the livesplit plugin to make the timer more fair. 
+I get asked a lot of questions about technical details about the timers in all the soulsgames. In this document I will try to write up how the base timers work in these games and how that base behavior is changed with the livesplit plugin to make the timer more fair. 
 
 * There are 2 technical topics to explain first; decoupling physics engines from framerate and truncating numeric datatypes.
 * After that I will explain how these topics come into play in Dark Souls 3, Sekiro: Shadows die twice and Elden Ring.
@@ -18,7 +18,7 @@ To achieve this, the render engine time how much time it takes to render a frame
 This change in delta time can be used as reference to the physics engine to move moving objects twice as far for this lagspike. This compensates for the lag. The secondary effect is that the game can be run at any framerate.
 
 ## Truncation of numeric datatypes
-This topic can be boring so I'll try to be brief. Computers can look at raw 1's and 0's in different ways - treat them as if they are text, numbers, etc. This is called datatypes. There isn't just 1 numeric datatype, there are lots of them. The types relevant for timers in soulsgames are floats and ints. An int is a whole positive or negative number and a float is a fraction, positive or negative. An integer can never have a decimal part, only the whole part. When adding a float to an integer, you lose whatever fraction the float has, because the integer can not represent this part. That means that we need to either round the floating point number to the closest whole, or we need to truncate it. When truncating it (also known as casting) we take whatever whole the float has, completely discard any decimal portion, and add that whole to the integer.
+Computers can look at raw 1's and 0's in different ways - treat them as if they are text, numbers, etc. This is called datatypes. There isn't just 1 numeric datatype, there are lots of them. The types relevant for timers in soulsgames are floats and ints. An int is a whole positive or negative number and a float is a fraction, positive or negative. An integer can never have a decimal part, only the whole part. When adding a float to an integer, you lose whatever fraction the float has, because the integer can not represent this part. That means that we need to either round the floating point number to the closest whole, or we need to truncate it. When truncating it (also known as casting) we take whatever whole the float has, completely discard any decimal portion, and add that whole to the integer.
 
 ## Timers in Dark Souls 3, Sekiro and Elden Ring
 Credit where credit's due:
