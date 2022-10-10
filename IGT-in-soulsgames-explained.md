@@ -39,7 +39,7 @@ You can see that due to the nature of the truncation, the amount of precision lo
 This is why lag will mess with your time, either positively or negatively - it's very hard to say and complete RNG if the framerates you get during a lagspike will positively or negatively influence the timer. For a speedrun, the most important thing is to have consistent times for each runner, so something has to be done to fix this problem.
 
 ## Fixing the timer
-It is technically unfeasible to change the datatype of IGT without having the sourcecode of the game. Instead, we have to change the code surrounding incrementing IGT. First, we allocate a memory location to store a float. Then, when the function to increase IGT is called, we execute our own code first:
+It is technically unfeasible to change the datatype of IGT without having the source code of the game. Instead, we have to change the code surrounding incrementing IGT. First, we allocate a memory location to store a float. Then, when the function to increase IGT is called, we execute our own code first:
 - Truncate the float again, but this time the other way around. Removal the whole number, 16, and only keep the decimal, 0.666.
 - increase the float we allocated by this number, since we started at 0, it is now 0.666.
 - Check if our float is bigger than 1.0. It is not, continue with the original code
