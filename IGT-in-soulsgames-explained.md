@@ -75,6 +75,8 @@ This fix is applied to Elden Ring and Sekiro, but not to Dark Souls 3.
 ## Timer jumping back after reloading a save
 You may have observed the timer jumping back a little bit when reloading a save after quiting out. Presumably this happens because the IGT value in memory is copied to the savefile early on during the saving process. The timer is still being incremented while the rest of the data is being saved, and the game is starting to fade out. The timer in memory has a higher value then the timer in the savefile. When the game is loading, it will copy the lower value from the savefile into the memory IGT value, which causes the timer to jump back a bit.
 
+In Sekiro's case, either milliseconds aren't saved to the savefile, or they aren't loaded into memory - either way, after quiting out and reloading in Sekiro, the amount of milliseconds you get on the timer is always 0. Each quitout is a lottery - you could win only 0.1 second, but if you get luck you could win 0.99 second.
+
 ## blackscreen removal
 Blackscreen removal works by looking at certain memory values in an object called the "FadeManager". This object is presumably responsible for fading the game in and out when loading cutscenes or blackscreens. Once the plugin detects that these memory values are signaling a fade in/out, the plugin will take the last good value of IGT, and overwrite the game's IGT value with this last known value on every frame. This causes the timer to give the illusion of being paused - in reality the game is still incrementing it's value every frame, the plugin is just undoing that action. A similar technique is applied to 3 loading screens in Dark Souls 3, where even though the game is loading the next area, the IGT value still gets increased every frame. 
 
