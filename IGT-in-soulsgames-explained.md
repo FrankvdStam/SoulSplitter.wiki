@@ -13,7 +13,7 @@ Without further ado, lets get to it.
 ## Separating physics engines from framerate
 Modern approaches to game engines employ some tricks to decouple updating the physics engine and internal state from the rendering engine. That means a game can be rendered at 30/60/120/144 FPS but still have the same physics characteristics - holding down forward will move you the same distance in-game at 30/60/120/144 FPS.
 
-To achieve this, the render engine times how much long it takes to render a frame. This is called the frame delta, the delta time between rendering 2 frames. At 60 FPS, this frame delta will be 16.666 milliseconds. If you suddenly have a big lagspike, and only get 30 FPS for a second, the frame delta would change to 33.333 milliseconds.
+To achieve this, the render engine times how long it takes to render a frame. This is called the frame delta, the delta time between rendering 2 frames. At 60 FPS, this frame delta will be 16.666 milliseconds. If you suddenly have a big lagspike, and only get 30 FPS for a second, the frame delta would change to 33.333 milliseconds.
 
 This change in delta time can be used as reference to the physics engine to move moving objects twice as far for this lagspike. This compensates for the lag. The secondary effect is that the game can be run at any framerate.
 
