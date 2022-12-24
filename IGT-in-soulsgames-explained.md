@@ -64,7 +64,7 @@ Next frame,
     - Decrease our float by 1.0, current value is now 0.665
 - Float is truncated to 16, IGT is increased by 16, lost precision now at 0.665
 
-You can see now that instead of letting the loss in precision build up by 0.6 every frame, it is correct for whenever possible and can never exceed 1.0 milliseconds. The timer will now run at the same speed, regardless of framerate or lag, for every runner.
+You can see now that instead of letting the loss in precision build up by 0.6 every frame, it is corrected for whenever possible and can never exceed 1.0 milliseconds. The timer will now run at the same speed, regardless of framerate or lag, for every runner.
 
 A new problem does arise though - the timer now runs at the same speed as the time does in the real world. That means that people refusing to use the livesplit plugin will have a slower timer, and thus have favorable times. This is fixed by just multiplying the time values and having the corrected IGT run 4% slower, to match with the stock timer. The times will now make sense and sort of match up with runners that don't use the plugin or console runners. 
 
