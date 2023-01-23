@@ -4,6 +4,7 @@ Welcome to the SoulSplitter wiki!
 * [installation]( https://github.com/FrankvdStam/SoulSplitter/wiki/Installation)
 * [Elden Ring](https://github.com/FrankvdStam/SoulSplitter/wiki/Elden-Ring)
 * [troubleshooting](https://github.com/FrankvdStam/SoulSplitter/wiki/troubleshooting)
+* [IGT in soulsgames explained](https://github.com/FrankvdStam/SoulSplitter/wiki/IGT-in-soulsgames-explained)
 
 # Event flags
 * [general information about event flags and how to log them while playing](https://github.com/FrankvdStam/SoulSplitter/wiki/Eventflags)
